@@ -1,0 +1,6 @@
+city,total_volume,late_rate_pct,avg_pickup_dur,gps_coverage_pct,sla_score_40,speed_score_30,telemetry_score_30,composite_health_index_100,operational_rank
+Jilin,466,0.0,136.84,82.4,40.0,26.31,24.72,91.03,1
+Yantai,1782,0.22,154.0,78.11,39.12,23.38,23.43,85.93,2
+Chongqing,1869,1.82,156.63,72.82,32.72,22.98,21.85,77.55,3
+Hangzhou,3549,1.8,165.14,65.51,32.8,21.8,19.65,74.25,4
+Shanghai,2334,3.17,168.78,66.37,27.32,21.33,19.91,68.56,5

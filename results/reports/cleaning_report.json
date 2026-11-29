@@ -1,0 +1,41 @@
+{
+  "execution_timestamp": "2026-10-16T10:24:41Z",
+  "duration_seconds": 47.41,
+  "pickup_audit": {
+    "initial_rows": 6136147,
+    "exclusions": {
+      "unparseable_timestamp": 0,
+      "invalid_coordinates": 0,
+      "negative_duration": 0,
+      "extreme_duration_over_24h": 185313
+    },
+    "final_clean_rows": 5950834,
+    "retention_pct": 96.98
+  },
+  "delivery_audit": {
+    "initial_rows": 4514661,
+    "exclusions": {
+      "unparseable_timestamp": 0,
+      "invalid_coordinates": 0,
+      "negative_duration": 3,
+      "extreme_duration_over_24h": 48590
+    },
+    "final_clean_rows": 4466068,
+    "retention_pct": 98.92
+  },
+  "integrated_audit": {
+    "matched_orders": 4306620,
+    "intercity_orders": 3154103,
+    "intracity_orders": 1152517,
+    "avg_pickup_duration_min": 162.85,
+    "avg_delivery_duration_min": 148.18,
+    "late_pickup_rate_pct": 1.77
+  },
+  "outputs": {
+    "pickup_clean": "/Users/shraddhafatangare/Documents/supply-chain-logistics/data/processed/pickup_clean.parquet",
+    "delivery_clean": "/Users/shraddhafatangare/Documents/supply-chain-logistics/data/processed/delivery_clean.parquet",
+    "orders_integrated": "/Users/shraddhafatangare/Documents/supply-chain-logistics/data/processed/orders_integrated.parquet",
+    "staging_sample_parquet": "/Users/shraddhafatangare/Documents/supply-chain-logistics/data/staging/orders_sample.parquet",
+    "staging_sample_csv": "/Users/shraddhafatangare/Documents/supply-chain-logistics/data/staging/orders_sample.csv"
+  }
+}

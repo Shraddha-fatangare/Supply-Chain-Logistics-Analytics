@@ -1,0 +1,21 @@
+# Supply Chain & Logistics Analytics - Dependencies
+# Python 3.10+ compatible
+
+# Core Data Processing & Parquet
+pandas>=2.0.0
+pyarrow>=14.0.0
+numpy>=1.24.0
+
+# Real-Time Streaming & Networking
+kafka-python-ng>=2.2.2
+requests>=2.31.0
+
+# Dashboard & Data Visualization
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# Testing & Code Quality
+pytest>=7.4.0
+
+# Distributed Processing & Orchestration
+pyspark>=3.5.0

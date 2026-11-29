@@ -1,0 +1,1548 @@
+{
+  "inspection_timestamp": "2026-10-16T10:23:34.896062",
+  "categories": {
+    "pickup": [
+      {
+        "file_name": "pickup_cq-00000-of-00001-a172031e5392f9d3.parquet",
+        "category": "pickup",
+        "size_mb": 83.68,
+        "rows": 1172703,
+        "cols": 19,
+        "unique_orders": 1172703,
+        "duplicate_order_ids": 0,
+        "unique_couriers": 2982,
+        "cities": [
+          "Chongqing"
+        ],
+        "column_stats": {
+          "order_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "region_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "city": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "courier_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "accept_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "time_window_start": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "time_window_end": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 105.37269,
+            "max": 109.63261,
+            "in_bounds_pct": 100.0
+          },
+          "lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 28.90918,
+            "max": 31.4058,
+            "in_bounds_pct": 100.0
+          },
+          "aoi_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "aoi_type": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "pickup_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "pickup_gps_time": {
+            "dtype": "object",
+            "null_count": 322742,
+            "null_pct": 27.52,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "pickup_gps_lng": {
+            "dtype": "float64",
+            "null_count": 322742,
+            "null_pct": 27.52,
+            "min": 103.31246,
+            "max": 121.19275,
+            "in_bounds_pct": 100.0
+          },
+          "pickup_gps_lat": {
+            "dtype": "float64",
+            "null_count": 322742,
+            "null_pct": 27.52,
+            "min": 19.99148,
+            "max": 39.91908,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_time": {
+            "dtype": "object",
+            "null_count": 547340,
+            "null_pct": 46.67,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_lng": {
+            "dtype": "float64",
+            "null_count": 547340,
+            "null_pct": 46.67,
+            "min": 104.0214,
+            "max": 121.18976,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_lat": {
+            "dtype": "float64",
+            "null_count": 547340,
+            "null_pct": 46.67,
+            "min": 24.81123,
+            "max": 39.91701,
+            "in_bounds_pct": 100.0
+          },
+          "ds": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          }
+        }
+      },
+      {
+        "file_name": "pickup_hz-00000-of-00001-2641abebfe50648a.parquet",
+        "category": "pickup",
+        "size_mb": 140.51,
+        "rows": 2130456,
+        "cols": 19,
+        "unique_orders": 2130456,
+        "duplicate_order_ids": 0,
+        "unique_couriers": 5347,
+        "cities": [
+          "Hangzhou"
+        ],
+        "column_stats": {
+          "order_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "region_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "city": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "courier_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "accept_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "time_window_start": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "time_window_end": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 119.00682,
+            "max": 120.95697,
+            "in_bounds_pct": 100.0
+          },
+          "lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 28.1021,
+            "max": 30.50087,
+            "in_bounds_pct": 100.0
+          },
+          "aoi_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "aoi_type": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "pickup_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "pickup_gps_time": {
+            "dtype": "object",
+            "null_count": 747022,
+            "null_pct": 35.06,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "pickup_gps_lng": {
+            "dtype": "float64",
+            "null_count": 747022,
+            "null_pct": 35.06,
+            "min": 102.53919,
+            "max": 126.07113,
+            "in_bounds_pct": 100.0
+          },
+          "pickup_gps_lat": {
+            "dtype": "float64",
+            "null_count": 747022,
+            "null_pct": 35.06,
+            "min": 20.00296,
+            "max": 42.92898,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_time": {
+            "dtype": "object",
+            "null_count": 1086734,
+            "null_pct": 51.01,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_lng": {
+            "dtype": "float64",
+            "null_count": 1086734,
+            "null_pct": 51.01,
+            "min": 102.53914,
+            "max": 126.07104,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_lat": {
+            "dtype": "float64",
+            "null_count": 1086734,
+            "null_pct": 51.01,
+            "min": 20.00799,
+            "max": 42.93695,
+            "in_bounds_pct": 100.0
+          },
+          "ds": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          }
+        }
+      },
+      {
+        "file_name": "pickup_jl-00000-of-00001-9b430a56a935f284.parquet",
+        "category": "pickup",
+        "size_mb": 19.81,
+        "rows": 261801,
+        "cols": 19,
+        "unique_orders": 261801,
+        "duplicate_order_ids": 0,
+        "unique_couriers": 665,
+        "cities": [
+          "Jilin"
+        ],
+        "column_stats": {
+          "order_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "region_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "city": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "courier_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "accept_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "time_window_start": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "time_window_end": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 126.05001,
+            "max": 130.36662,
+            "in_bounds_pct": 100.0
+          },
+          "lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 42.8584,
+            "max": 44.42747,
+            "in_bounds_pct": 100.0
+          },
+          "aoi_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "aoi_type": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "pickup_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "pickup_gps_time": {
+            "dtype": "object",
+            "null_count": 42053,
+            "null_pct": 16.06,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "pickup_gps_lng": {
+            "dtype": "float64",
+            "null_count": 42053,
+            "null_pct": 16.06,
+            "min": 121.18958,
+            "max": 130.35077,
+            "in_bounds_pct": 100.0
+          },
+          "pickup_gps_lat": {
+            "dtype": "float64",
+            "null_count": 42053,
+            "null_pct": 16.06,
+            "min": 31.18072,
+            "max": 44.58595,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_time": {
+            "dtype": "object",
+            "null_count": 81832,
+            "null_pct": 31.26,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_lng": {
+            "dtype": "float64",
+            "null_count": 81832,
+            "null_pct": 31.26,
+            "min": 125.31236,
+            "max": 127.67306,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_lat": {
+            "dtype": "float64",
+            "null_count": 81832,
+            "null_pct": 31.26,
+            "min": 42.59844,
+            "max": 44.57881,
+            "in_bounds_pct": 100.0
+          },
+          "ds": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          }
+        }
+      },
+      {
+        "file_name": "pickup_sh-00000-of-00001-79fabe8088e723a2.parquet",
+        "category": "pickup",
+        "size_mb": 93.64,
+        "rows": 1424406,
+        "cols": 19,
+        "unique_orders": 1424406,
+        "duplicate_order_ids": 0,
+        "unique_couriers": 4494,
+        "cities": [
+          "Shanghai"
+        ],
+        "column_stats": {
+          "order_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "region_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "city": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "courier_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "accept_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "time_window_start": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "time_window_end": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 121.17143,
+            "max": 121.88499,
+            "in_bounds_pct": 100.0
+          },
+          "lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 30.72893,
+            "max": 31.63177,
+            "in_bounds_pct": 100.0
+          },
+          "aoi_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "aoi_type": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "pickup_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "pickup_gps_time": {
+            "dtype": "object",
+            "null_count": 441333,
+            "null_pct": 30.98,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "pickup_gps_lng": {
+            "dtype": "float64",
+            "null_count": 441333,
+            "null_pct": 30.98,
+            "min": 107.75562,
+            "max": 122.33722,
+            "in_bounds_pct": 100.0
+          },
+          "pickup_gps_lat": {
+            "dtype": "float64",
+            "null_count": 441333,
+            "null_pct": 30.98,
+            "min": 28.38415,
+            "max": 35.55553,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_time": {
+            "dtype": "object",
+            "null_count": 654425,
+            "null_pct": 45.94,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_lng": {
+            "dtype": "float64",
+            "null_count": 654425,
+            "null_pct": 45.94,
+            "min": 110.88091,
+            "max": 122.44972,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_lat": {
+            "dtype": "float64",
+            "null_count": 654425,
+            "null_pct": 45.94,
+            "min": 28.38474,
+            "max": 35.55869,
+            "in_bounds_pct": 100.0
+          },
+          "ds": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          }
+        }
+      },
+      {
+        "file_name": "pickup_yt-00000-of-00001-6d21a4dccd28ee03.parquet",
+        "category": "pickup",
+        "size_mb": 85.07,
+        "rows": 1146781,
+        "cols": 19,
+        "unique_orders": 1146781,
+        "duplicate_order_ids": 0,
+        "unique_couriers": 2593,
+        "cities": [
+          "Yantai"
+        ],
+        "column_stats": {
+          "order_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "region_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "city": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "courier_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "accept_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "time_window_start": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "time_window_end": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 119.85082,
+            "max": 121.63418,
+            "in_bounds_pct": 100.0
+          },
+          "lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 36.71587,
+            "max": 37.81653,
+            "in_bounds_pct": 100.0
+          },
+          "aoi_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "aoi_type": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "pickup_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "pickup_gps_time": {
+            "dtype": "object",
+            "null_count": 239712,
+            "null_pct": 20.9,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "pickup_gps_lng": {
+            "dtype": "float64",
+            "null_count": 239712,
+            "null_pct": 20.9,
+            "min": 110.88125,
+            "max": 126.55297,
+            "in_bounds_pct": 100.0
+          },
+          "pickup_gps_lat": {
+            "dtype": "float64",
+            "null_count": 239712,
+            "null_pct": 20.9,
+            "min": 22.56661,
+            "max": 45.67432,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_time": {
+            "dtype": "object",
+            "null_count": 412040,
+            "null_pct": 35.93,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_lng": {
+            "dtype": "float64",
+            "null_count": 412040,
+            "null_pct": 35.93,
+            "min": 113.8535,
+            "max": 126.55276,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_lat": {
+            "dtype": "float64",
+            "null_count": 412040,
+            "null_pct": 35.93,
+            "min": 22.56592,
+            "max": 45.67428,
+            "in_bounds_pct": 100.0
+          },
+          "ds": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          }
+        }
+      }
+    ],
+    "delivery": [
+      {
+        "file_name": "delivery_cq-00000-of-00001-465887add76aeabc.parquet",
+        "category": "delivery",
+        "size_mb": 58.98,
+        "rows": 931351,
+        "cols": 17,
+        "unique_orders": 931351,
+        "duplicate_order_ids": 0,
+        "unique_couriers": 1494,
+        "cities": [
+          "Chongqing"
+        ],
+        "column_stats": {
+          "order_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "region_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "city": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "courier_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 102.47209,
+            "max": 116.40609,
+            "in_bounds_pct": 100.0
+          },
+          "lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 28.47095,
+            "max": 39.91198,
+            "in_bounds_pct": 100.0
+          },
+          "aoi_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "aoi_type": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "accept_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 105.62791,
+            "max": 120.03841,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 29.04341,
+            "max": 31.17579,
+            "in_bounds_pct": 100.0
+          },
+          "delivery_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "delivery_gps_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "delivery_gps_lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": -8e-05,
+            "max": 120.82157,
+            "in_bounds_pct": 100.0
+          },
+          "delivery_gps_lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": -8e-05,
+            "max": 39.91199,
+            "in_bounds_pct": 100.0
+          },
+          "ds": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          }
+        }
+      },
+      {
+        "file_name": "delivery_hz-00000-of-00001-8090c86f64781f71.parquet",
+        "category": "delivery",
+        "size_mb": 111.07,
+        "rows": 1861600,
+        "cols": 17,
+        "unique_orders": 1861600,
+        "duplicate_order_ids": 0,
+        "unique_couriers": 1392,
+        "cities": [
+          "Hangzhou"
+        ],
+        "column_stats": {
+          "order_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "region_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "city": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "courier_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 113.40487,
+            "max": 121.44205,
+            "in_bounds_pct": 100.0
+          },
+          "lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 23.11348,
+            "max": 33.04906,
+            "in_bounds_pct": 100.0
+          },
+          "aoi_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "aoi_type": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "accept_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 119.10311,
+            "max": 121.3074,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 29.43721,
+            "max": 31.14004,
+            "in_bounds_pct": 100.0
+          },
+          "delivery_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "delivery_gps_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "delivery_gps_lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": -9e-05,
+            "max": 139.75614,
+            "in_bounds_pct": 100.0
+          },
+          "delivery_gps_lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": -9e-05,
+            "max": 45.76194,
+            "in_bounds_pct": 100.0
+          },
+          "ds": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          }
+        }
+      },
+      {
+        "file_name": "delivery_jl-00000-of-00001-a4fbefe3c368583c.parquet",
+        "category": "delivery",
+        "size_mb": 2.17,
+        "rows": 31415,
+        "cols": 17,
+        "unique_orders": 31415,
+        "duplicate_order_ids": 0,
+        "unique_couriers": 57,
+        "cities": [
+          "Jilin"
+        ],
+        "column_stats": {
+          "order_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "region_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "city": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "courier_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 126.41956,
+            "max": 126.81905,
+            "in_bounds_pct": 100.0
+          },
+          "lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 43.6846,
+            "max": 44.22335,
+            "in_bounds_pct": 100.0
+          },
+          "aoi_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "aoi_type": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "accept_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_lng": {
+            "dtype": "float64",
+            "null_count": 955,
+            "null_pct": 3.04,
+            "min": -9e-05,
+            "max": 126.62885,
+            "in_bounds_pct": 99.97
+          },
+          "accept_gps_lat": {
+            "dtype": "float64",
+            "null_count": 955,
+            "null_pct": 3.04,
+            "min": -9e-05,
+            "max": 43.94521,
+            "in_bounds_pct": 99.97
+          },
+          "delivery_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "delivery_gps_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "delivery_gps_lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 4e-05,
+            "max": 126.67634,
+            "in_bounds_pct": 100.0
+          },
+          "delivery_gps_lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 3e-05,
+            "max": 43.99768,
+            "in_bounds_pct": 100.0
+          },
+          "ds": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          }
+        }
+      },
+      {
+        "file_name": "delivery_sh-00000-of-00001-ad9a4b1d79823540.parquet",
+        "category": "delivery",
+        "size_mb": 90.45,
+        "rows": 1483864,
+        "cols": 17,
+        "unique_orders": 1483864,
+        "duplicate_order_ids": 0,
+        "unique_couriers": 1733,
+        "cities": [
+          "Shanghai"
+        ],
+        "column_stats": {
+          "order_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "region_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "city": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "courier_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 102.08492,
+            "max": 121.95474,
+            "in_bounds_pct": 100.0
+          },
+          "lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 26.69903,
+            "max": 39.9119,
+            "in_bounds_pct": 100.0
+          },
+          "aoi_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "aoi_type": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "accept_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 106.50668,
+            "max": 121.86469,
+            "in_bounds_pct": 100.0
+          },
+          "accept_gps_lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 29.58773,
+            "max": 31.41069,
+            "in_bounds_pct": 100.0
+          },
+          "delivery_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "delivery_gps_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "delivery_gps_lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": -9e-05,
+            "max": 121.97486,
+            "in_bounds_pct": 99.99
+          },
+          "delivery_gps_lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": -9e-05,
+            "max": 39.90639,
+            "in_bounds_pct": 99.99
+          },
+          "ds": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          }
+        }
+      },
+      {
+        "file_name": "delivery_yt-00000-of-00001-cc85c1fcb1d10955.parquet",
+        "category": "delivery",
+        "size_mb": 14.12,
+        "rows": 206431,
+        "cols": 17,
+        "unique_orders": 206431,
+        "duplicate_order_ids": 0,
+        "unique_couriers": 205,
+        "cities": [
+          "Yantai"
+        ],
+        "column_stats": {
+          "order_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "region_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "city": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "courier_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 119.63135,
+            "max": 121.88808,
+            "in_bounds_pct": 100.0
+          },
+          "lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": 36.59017,
+            "max": 38.0163,
+            "in_bounds_pct": 100.0
+          },
+          "aoi_id": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "aoi_type": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          },
+          "accept_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "accept_gps_lng": {
+            "dtype": "float64",
+            "null_count": 2422,
+            "null_pct": 1.17,
+            "min": -9e-05,
+            "max": 121.58099,
+            "in_bounds_pct": 99.95
+          },
+          "accept_gps_lat": {
+            "dtype": "float64",
+            "null_count": 2422,
+            "null_pct": 1.17,
+            "min": -9e-05,
+            "max": 37.8213,
+            "in_bounds_pct": 99.95
+          },
+          "delivery_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "delivery_gps_time": {
+            "dtype": "object",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "timestamp_check": {
+              "sample_tested": 10000,
+              "valid_count": 10000,
+              "success_rate": 100.0,
+              "format": "%m-%d %H:%M:%S"
+            }
+          },
+          "delivery_gps_lng": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": -5e-05,
+            "max": 121.88806,
+            "in_bounds_pct": 100.0
+          },
+          "delivery_gps_lat": {
+            "dtype": "float64",
+            "null_count": 0,
+            "null_pct": 0.0,
+            "min": -6e-05,
+            "max": 37.82532,
+            "in_bounds_pct": 100.0
+          },
+          "ds": {
+            "dtype": "int64",
+            "null_count": 0,
+            "null_pct": 0.0
+          }
+        }
+      }
+    ]
+  },
+  "cross_dataset_overlap": {
+    "total_unique_pickup_orders": 6136147,
+    "total_unique_delivery_orders": 4514661,
+    "matched_orders": 4488810,
+    "overlap_pct_of_delivery": 99.43,
+    "overlap_pct_of_pickup": 73.15,
+    "pickup_only_orders": 1647337,
+    "delivery_only_orders": 25851
+  }
+}

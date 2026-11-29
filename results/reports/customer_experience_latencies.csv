@@ -1,0 +1,4 @@
+Operational Metric,P50 (Median),P75,P90,P95,P99 (Extreme Tail)
+First-Mile Pickup Latency (min),113.0,183.0,346.1,489.0,1105.1
+Last-Mile Delivery Latency (min),105.0,189.0,314.0,449.0,679.0
+Total Hub Transit Time (hours),1365.0,2281.7,3032.4,3432.5,3985.6

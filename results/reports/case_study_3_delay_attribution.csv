@@ -1,0 +1,23 @@
+origin_city,destination_city,total_orders,avg_first_mile_pickup_min,avg_last_mile_delivery_min,avg_total_transit_hours,first_mile_time_share_pct,last_mile_time_share_pct,primary_delay_driver
+Hangzhou,Hangzhou,1455,165.45,147.67,146.04,52.84,47.16,First-Mile Bottleneck
+Hangzhou,Shanghai,1190,166.39,108.3,568.61,60.57,39.43,First-Mile Bottleneck
+Shanghai,Hangzhou,983,176.38,146.96,-91.27,54.55,45.45,First-Mile Bottleneck
+Chongqing,Hangzhou,765,158.2,155.06,239.97,50.5,49.5,First-Mile Bottleneck
+Shanghai,Shanghai,742,162.05,106.35,188.75,60.37,39.63,First-Mile Bottleneck
+Hangzhou,Chongqing,729,163.18,203.91,250.18,44.45,55.55,Last-Mile Bottleneck
+Yantai,Hangzhou,722,154.4,145.61,233.76,51.46,48.54,First-Mile Bottleneck
+Chongqing,Shanghai,638,155.44,101.35,621.52,60.53,39.47,First-Mile Bottleneck
+Yantai,Shanghai,602,148.09,101.63,581.01,59.3,40.7,First-Mile Bottleneck
+Shanghai,Chongqing,489,161.89,203.12,-88.22,44.35,55.65,Last-Mile Bottleneck
+Yantai,Chongqing,380,161.74,208.56,273.39,43.68,56.32,Last-Mile Bottleneck
+Chongqing,Chongqing,371,156.91,199.98,281.44,43.97,56.03,Last-Mile Bottleneck
+Jilin,Hangzhou,191,138.22,154.28,135.85,47.25,52.75,Last-Mile Bottleneck
+Jilin,Shanghai,163,122.48,100.91,412.98,54.83,45.17,First-Mile Bottleneck
+Hangzhou,Yantai,152,169.18,245.76,-13.21,40.77,59.23,Last-Mile Bottleneck
+Shanghai,Yantai,96,180.27,248.31,-123.1,42.06,57.94,Last-Mile Bottleneck
+Jilin,Chongqing,84,148.31,176.13,382.28,45.71,54.29,Last-Mile Bottleneck
+Chongqing,Yantai,82,150.48,217.89,-0.42,40.85,59.15,Last-Mile Bottleneck
+Yantai,Yantai,66,162.77,244.7,-87.93,39.95,60.05,Last-Mile Bottleneck
+Shanghai,Jilin,24,159.5,220.21,145.66,42.01,57.99,Last-Mile Bottleneck
+Hangzhou,Jilin,23,116.52,175.78,-97.19,39.86,60.14,Last-Mile Bottleneck
+Jilin,Yantai,23,203.3,231.61,292.07,46.75,53.25,Last-Mile Bottleneck

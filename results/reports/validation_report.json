@@ -1,0 +1,35 @@
+{
+  "overall_status": "PASSED",
+  "tests_run": 4,
+  "tests_passed": 4,
+  "results": [
+    {
+      "file": "pickup_clean.parquet",
+      "status": "PASSED",
+      "rows": 5950834,
+      "size_mb": 286.35,
+      "issues": []
+    },
+    {
+      "file": "delivery_clean.parquet",
+      "status": "PASSED",
+      "rows": 4466068,
+      "size_mb": 200.97,
+      "issues": []
+    },
+    {
+      "file": "orders_integrated.parquet",
+      "status": "PASSED",
+      "rows": 4306620,
+      "size_mb": 312.3,
+      "issues": []
+    },
+    {
+      "file": "orders_sample.parquet",
+      "status": "PASSED",
+      "rows": 10000,
+      "size_mb": 1.05,
+      "issues": []
+    }
+  ]
+}

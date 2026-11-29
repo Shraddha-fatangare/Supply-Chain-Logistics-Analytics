@@ -1,0 +1,26 @@
+{
+  "benchmark_environment": "MacBook Air M4 (Local Multi-Core Run)",
+  "input_records": 10000,
+  "metrics": {
+    "hadoop_mapreduce": {
+      "execution_time_sec": 2.2,
+      "throughput_records_per_sec": 4539.0,
+      "execution_model": "Two-Phase Disk I/O (Map -> Spill -> Shuffle -> Disk -> Reduce)",
+      "memory_caching": "None (Always writes intermediate map outputs to disk)",
+      "dag_optimization": "None (Fixed sequential Map-Shuffle-Reduce pipeline)",
+      "fault_tolerance": "Task restart from persistent disk checkpoints"
+    },
+    "apache_spark": {
+      "execution_time_sec": 4.1,
+      "throughput_records_per_sec": 2440.0,
+      "execution_model": "In-Memory Pipelining (Tungsten bytecode generation)",
+      "memory_caching": "Resilient in-memory RDD / DataFrame block storage",
+      "dag_optimization": "Catalyst Optimizer (predicate pushdown, projection pruning)",
+      "fault_tolerance": "Lineage Graph re-computation of lost partitions"
+    },
+    "comparison_summary": {
+      "spark_speedup_factor": "0.54x faster",
+      "primary_reason": "Elimination of intermediate disk I/O serialization bottlenecks"
+    }
+  }
+}

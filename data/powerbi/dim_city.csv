@@ -1,0 +1,6 @@
+city_id,city_name,metropolitan_tier,geographic_region,logistics_hub_classification
+1,Chongqing,Tier 1 Inland Mega-City,Southwest (Sichuan Basin),Regional Mountainous Distribution Hub
+2,Hangzhou,Tier 1 E-Commerce Hub,East Coast (Zhejiang),Primary E-Commerce Sorting Center
+3,Jilin,Tier 2 Northern City,Northeast (Jilin Province),Cold-Chain Northern Outpost
+4,Shanghai,Tier 1 Mega-City,East Coast (Yangtze Delta),Primary Coastal Mega-Hub
+5,Yantai,Tier 2 Coastal City,North Coast (Shandong),Port Regional Feeder Hub

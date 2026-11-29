@@ -1,0 +1,794 @@
+courier_id,city,total_dispatches,avg_pickup_min,total_late_pickups,late_pickup_pct,avg_delay_minutes,efficiency_rank,performance_tier
+11113,Chongqing,16,162.69,0,0.0,-104.31,1,Tier 3 - Needs Coaching
+5006,Chongqing,15,166.6,0,0.0,-106.07,2,Tier 1 - Elite (Top 25%)
+6057,Chongqing,14,140.29,0,0.0,-173.5,3,Tier 2 - Reliable
+6113,Chongqing,14,136.64,0,0.0,-58.93,3,Tier 2 - Reliable
+12907,Chongqing,14,159.36,0,0.0,-93.21,3,Tier 3 - Needs Coaching
+3270,Chongqing,13,155.31,0,0.0,-88.77,4,Tier 1 - Elite (Top 25%)
+7226,Chongqing,13,151.23,0,0.0,-68.62,4,Tier 2 - Reliable
+11873,Chongqing,13,128.92,0,0.0,-81.92,4,Tier 3 - Needs Coaching
+14207,Chongqing,13,218.77,0,0.0,-46.23,4,Tier 4 - High SLA Risk
+1194,Chongqing,12,145.67,0,0.0,-207.92,5,Tier 1 - Elite (Top 25%)
+2571,Chongqing,12,82.33,0,0.0,-93.42,5,Tier 1 - Elite (Top 25%)
+3471,Chongqing,12,137.42,0,0.0,-192.5,5,Tier 1 - Elite (Top 25%)
+4951,Chongqing,12,135.67,0,0.0,-81.42,5,Tier 1 - Elite (Top 25%)
+11085,Chongqing,12,171.08,0,0.0,-63.0,5,Tier 3 - Needs Coaching
+11815,Chongqing,12,109.83,0,0.0,-123.08,5,Tier 3 - Needs Coaching
+13614,Chongqing,12,108.17,0,0.0,-301.33,5,Tier 4 - High SLA Risk
+4172,Chongqing,11,89.09,0,0.0,-130.91,6,Tier 1 - Elite (Top 25%)
+5260,Chongqing,11,120.73,0,0.0,-221.09,6,Tier 1 - Elite (Top 25%)
+5579,Chongqing,11,125.0,0,0.0,-91.82,6,Tier 1 - Elite (Top 25%)
+10152,Chongqing,11,81.91,0,0.0,-232.64,6,Tier 3 - Needs Coaching
+11909,Chongqing,11,104.09,0,0.0,-130.09,6,Tier 3 - Needs Coaching
+13404,Chongqing,11,156.91,0,0.0,-86.91,6,Tier 3 - Needs Coaching
+5811,Chongqing,10,63.4,0,0.0,-170.7,7,Tier 2 - Reliable
+7603,Chongqing,10,157.7,0,0.0,-90.5,7,Tier 2 - Reliable
+8032,Chongqing,10,100.5,0,0.0,-67.8,7,Tier 2 - Reliable
+8047,Chongqing,10,231.8,0,0.0,-58.6,7,Tier 2 - Reliable
+8277,Chongqing,10,200.8,0,0.0,-42.1,7,Tier 2 - Reliable
+8499,Chongqing,10,113.8,0,0.0,-89.2,7,Tier 2 - Reliable
+9866,Chongqing,10,57.8,0,0.0,-111.3,7,Tier 3 - Needs Coaching
+10882,Chongqing,10,236.3,0,0.0,-168.5,7,Tier 3 - Needs Coaching
+12675,Chongqing,10,160.2,0,0.0,-69.5,7,Tier 3 - Needs Coaching
+1289,Chongqing,9,33.44,0,0.0,-112.89,8,Tier 1 - Elite (Top 25%)
+2707,Chongqing,9,105.67,0,0.0,-89.22,8,Tier 1 - Elite (Top 25%)
+3810,Chongqing,9,79.78,0,0.0,-119.44,8,Tier 1 - Elite (Top 25%)
+3953,Chongqing,9,109.0,0,0.0,-273.89,8,Tier 1 - Elite (Top 25%)
+6908,Chongqing,9,95.22,0,0.0,-81.11,8,Tier 2 - Reliable
+7033,Chongqing,9,156.11,0,0.0,-70.22,8,Tier 2 - Reliable
+8659,Chongqing,9,213.22,0,0.0,-367.11,8,Tier 2 - Reliable
+9023,Chongqing,9,87.22,0,0.0,-46.89,8,Tier 2 - Reliable
+9259,Chongqing,9,184.67,0,0.0,-109.56,8,Tier 3 - Needs Coaching
+9588,Chongqing,9,304.22,0,0.0,-68.89,8,Tier 3 - Needs Coaching
+13994,Chongqing,9,162.89,0,0.0,-99.44,8,Tier 4 - High SLA Risk
+14618,Chongqing,9,71.44,0,0.0,-101.33,8,Tier 4 - High SLA Risk
+14992,Chongqing,9,150.44,0,0.0,-226.22,8,Tier 4 - High SLA Risk
+15239,Chongqing,9,181.89,0,0.0,-82.22,8,Tier 4 - High SLA Risk
+15344,Chongqing,9,113.56,0,0.0,-102.78,8,Tier 4 - High SLA Risk
+384,Chongqing,8,232.25,0,0.0,-213.5,9,Tier 1 - Elite (Top 25%)
+818,Chongqing,8,164.5,0,0.0,-285.88,9,Tier 1 - Elite (Top 25%)
+1732,Chongqing,8,126.13,0,0.0,-78.75,9,Tier 1 - Elite (Top 25%)
+1928,Chongqing,8,112.38,0,0.0,-76.0,9,Tier 1 - Elite (Top 25%)
+2047,Chongqing,8,87.5,0,0.0,-75.75,9,Tier 1 - Elite (Top 25%)
+2615,Chongqing,8,128.63,0,0.0,-105.25,9,Tier 1 - Elite (Top 25%)
+3890,Chongqing,8,168.63,0,0.0,-79.13,9,Tier 1 - Elite (Top 25%)
+6476,Chongqing,8,115.75,0,0.0,-83.38,9,Tier 2 - Reliable
+6487,Chongqing,8,200.5,0,0.0,-76.38,9,Tier 2 - Reliable
+6772,Chongqing,8,274.63,0,0.0,-188.13,9,Tier 2 - Reliable
+8238,Chongqing,8,293.0,0,0.0,-104.88,9,Tier 2 - Reliable
+9782,Chongqing,8,90.75,0,0.0,-68.13,9,Tier 3 - Needs Coaching
+9944,Chongqing,8,161.0,0,0.0,-73.75,9,Tier 3 - Needs Coaching
+9980,Chongqing,8,163.0,0,0.0,-88.88,9,Tier 3 - Needs Coaching
+10885,Chongqing,8,178.13,0,0.0,-53.75,9,Tier 3 - Needs Coaching
+10920,Chongqing,8,125.88,0,0.0,-103.75,9,Tier 3 - Needs Coaching
+11648,Chongqing,8,304.63,0,0.0,-83.63,9,Tier 3 - Needs Coaching
+15209,Chongqing,8,78.88,0,0.0,-100.5,9,Tier 4 - High SLA Risk
+15498,Chongqing,8,174.38,0,0.0,-177.75,9,Tier 4 - High SLA Risk
+15819,Chongqing,8,139.38,0,0.0,-74.38,9,Tier 4 - High SLA Risk
+15921,Chongqing,8,93.63,0,0.0,-95.88,9,Tier 4 - High SLA Risk
+4481,Chongqing,7,185.0,0,0.0,-68.86,10,Tier 1 - Elite (Top 25%)
+5066,Chongqing,7,130.43,0,0.0,-57.57,10,Tier 1 - Elite (Top 25%)
+6529,Chongqing,7,249.14,0,0.0,-104.86,10,Tier 2 - Reliable
+7818,Chongqing,7,161.71,0,0.0,-45.14,10,Tier 2 - Reliable
+8815,Chongqing,7,106.86,0,0.0,-98.29,10,Tier 2 - Reliable
+8994,Chongqing,7,100.57,0,0.0,-70.57,10,Tier 2 - Reliable
+9737,Chongqing,7,146.43,0,0.0,-165.86,10,Tier 3 - Needs Coaching
+10674,Chongqing,7,432.86,0,0.0,-59.43,10,Tier 3 - Needs Coaching
+11570,Chongqing,7,78.14,0,0.0,-54.86,10,Tier 3 - Needs Coaching
+11660,Chongqing,7,224.86,0,0.0,-73.0,10,Tier 3 - Needs Coaching
+11758,Chongqing,7,268.57,0,0.0,-57.71,10,Tier 3 - Needs Coaching
+12805,Chongqing,7,89.29,0,0.0,-67.43,10,Tier 3 - Needs Coaching
+12980,Chongqing,7,92.57,0,0.0,-73.0,10,Tier 3 - Needs Coaching
+14150,Chongqing,7,323.0,0,0.0,-94.57,10,Tier 4 - High SLA Risk
+15285,Chongqing,7,93.0,0,0.0,-100.43,10,Tier 4 - High SLA Risk
+1445,Chongqing,6,133.83,0,0.0,-77.67,11,Tier 1 - Elite (Top 25%)
+1450,Chongqing,6,63.5,0,0.0,-125.0,11,Tier 1 - Elite (Top 25%)
+3269,Chongqing,6,86.33,0,0.0,-101.33,11,Tier 1 - Elite (Top 25%)
+3449,Chongqing,6,201.67,0,0.0,-356.67,11,Tier 1 - Elite (Top 25%)
+4647,Chongqing,6,316.83,0,0.0,-103.33,11,Tier 1 - Elite (Top 25%)
+5064,Chongqing,6,112.83,0,0.0,-75.17,11,Tier 1 - Elite (Top 25%)
+5800,Chongqing,6,301.33,0,0.0,-93.5,11,Tier 2 - Reliable
+6534,Chongqing,6,151.67,0,0.0,-99.83,11,Tier 2 - Reliable
+7560,Chongqing,6,138.0,0,0.0,-91.67,11,Tier 2 - Reliable
+7994,Chongqing,6,184.5,0,0.0,-55.67,11,Tier 2 - Reliable
+8270,Chongqing,6,91.67,0,0.0,-82.67,11,Tier 2 - Reliable
+8684,Chongqing,6,328.33,0,0.0,-356.5,11,Tier 2 - Reliable
+8898,Chongqing,6,142.33,0,0.0,-75.67,11,Tier 2 - Reliable
+8904,Chongqing,6,280.5,0,0.0,-281.83,11,Tier 2 - Reliable
+9140,Chongqing,6,145.0,0,0.0,-111.17,11,Tier 2 - Reliable
+9179,Chongqing,6,148.5,0,0.0,-341.5,11,Tier 2 - Reliable
+10208,Chongqing,6,102.83,0,0.0,-89.5,11,Tier 3 - Needs Coaching
+13422,Chongqing,6,145.17,0,0.0,-109.0,11,Tier 3 - Needs Coaching
+13486,Chongqing,6,146.5,0,0.0,-41.83,11,Tier 3 - Needs Coaching
+14298,Chongqing,6,140.33,0,0.0,-45.17,11,Tier 4 - High SLA Risk
+15791,Chongqing,6,65.67,0,0.0,-93.17,11,Tier 4 - High SLA Risk
+903,Chongqing,5,177.4,0,0.0,-68.6,12,Tier 1 - Elite (Top 25%)
+2321,Chongqing,5,87.0,0,0.0,-84.4,12,Tier 1 - Elite (Top 25%)
+2582,Chongqing,5,118.2,0,0.0,-67.6,12,Tier 1 - Elite (Top 25%)
+3000,Chongqing,5,168.0,0,0.0,-89.8,12,Tier 1 - Elite (Top 25%)
+3245,Chongqing,5,115.4,0,0.0,-49.8,12,Tier 1 - Elite (Top 25%)
+3738,Chongqing,5,82.4,0,0.0,-81.0,12,Tier 1 - Elite (Top 25%)
+4069,Chongqing,5,255.6,0,0.0,-357.4,12,Tier 1 - Elite (Top 25%)
+4283,Chongqing,5,148.2,0,0.0,-50.2,12,Tier 1 - Elite (Top 25%)
+5449,Chongqing,5,123.6,0,0.0,-79.0,12,Tier 1 - Elite (Top 25%)
+6275,Chongqing,5,93.2,0,0.0,-145.2,12,Tier 2 - Reliable
+8034,Chongqing,5,116.4,0,0.0,-77.2,12,Tier 2 - Reliable
+8205,Chongqing,5,150.4,0,0.0,-61.2,12,Tier 2 - Reliable
+8713,Chongqing,5,101.2,0,0.0,-43.0,12,Tier 2 - Reliable
+8840,Chongqing,5,112.0,0,0.0,-61.4,12,Tier 2 - Reliable
+9041,Chongqing,5,76.2,0,0.0,-86.4,12,Tier 2 - Reliable
+10213,Chongqing,5,95.6,0,0.0,-73.8,12,Tier 3 - Needs Coaching
+10901,Chongqing,5,111.2,0,0.0,-92.4,12,Tier 3 - Needs Coaching
+12432,Chongqing,5,129.8,0,0.0,-69.8,12,Tier 3 - Needs Coaching
+12598,Chongqing,5,144.0,0,0.0,-64.4,12,Tier 3 - Needs Coaching
+12735,Chongqing,5,274.4,0,0.0,-73.0,12,Tier 3 - Needs Coaching
+12757,Chongqing,5,95.8,0,0.0,-82.2,12,Tier 3 - Needs Coaching
+12974,Chongqing,5,240.4,0,0.0,-137.4,12,Tier 3 - Needs Coaching
+13016,Chongqing,5,276.0,0,0.0,-151.2,12,Tier 3 - Needs Coaching
+14019,Chongqing,5,135.2,0,0.0,-53.2,12,Tier 4 - High SLA Risk
+14095,Chongqing,5,216.8,0,0.0,-332.0,12,Tier 4 - High SLA Risk
+14486,Chongqing,5,157.2,0,0.0,-405.4,12,Tier 4 - High SLA Risk
+14900,Chongqing,5,202.4,0,0.0,-55.8,12,Tier 4 - High SLA Risk
+15367,Chongqing,5,118.8,0,0.0,-148.8,12,Tier 4 - High SLA Risk
+15469,Chongqing,5,328.0,0,0.0,-147.0,12,Tier 4 - High SLA Risk
+5179,Chongqing,18,105.5,1,5.56,-105.94,13,Tier 4 - High SLA Risk
+10365,Chongqing,11,152.91,1,9.09,-74.64,14,Tier 4 - High SLA Risk
+2317,Chongqing,10,183.0,1,10.0,-55.2,15,Tier 4 - High SLA Risk
+2270,Chongqing,9,165.56,1,11.11,-128.0,16,Tier 4 - High SLA Risk
+2801,Chongqing,9,171.78,1,11.11,-69.44,16,Tier 4 - High SLA Risk
+5497,Chongqing,8,223.5,1,12.5,-71.75,17,Tier 4 - High SLA Risk
+10888,Chongqing,7,229.29,1,14.29,-16.0,18,Tier 4 - High SLA Risk
+7050,Chongqing,6,102.83,1,16.67,-90.17,19,Tier 4 - High SLA Risk
+4057,Chongqing,11,115.0,2,18.18,-69.09,20,Tier 4 - High SLA Risk
+7648,Chongqing,5,172.8,1,20.0,-63.6,21,Tier 4 - High SLA Risk
+953,Chongqing,12,248.58,3,25.0,-65.0,22,Tier 4 - High SLA Risk
+6719,Chongqing,14,164.36,4,28.57,0.0,23,Tier 4 - High SLA Risk
+7630,Chongqing,7,185.86,2,28.57,-57.57,24,Tier 4 - High SLA Risk
+630,Chongqing,9,139.78,3,33.33,-61.89,25,Tier 4 - High SLA Risk
+11997,Chongqing,6,190.17,2,33.33,-26.83,26,Tier 4 - High SLA Risk
+14126,Chongqing,7,294.86,3,42.86,-19.71,27,Tier 4 - High SLA Risk
+427,Hangzhou,23,112.17,0,0.0,-100.3,1,Tier 1 - Elite (Top 25%)
+504,Hangzhou,20,145.05,0,0.0,-101.85,2,Tier 1 - Elite (Top 25%)
+15566,Hangzhou,19,203.21,0,0.0,-67.84,3,Tier 4 - High SLA Risk
+857,Hangzhou,18,197.89,0,0.0,-59.72,4,Tier 1 - Elite (Top 25%)
+11699,Hangzhou,18,185.11,0,0.0,-76.61,4,Tier 3 - Needs Coaching
+1990,Hangzhou,17,265.94,0,0.0,-53.53,5,Tier 1 - Elite (Top 25%)
+4049,Hangzhou,17,142.65,0,0.0,-98.41,5,Tier 1 - Elite (Top 25%)
+7473,Hangzhou,17,217.24,0,0.0,-73.06,5,Tier 2 - Reliable
+7563,Hangzhou,17,102.0,0,0.0,-96.41,5,Tier 2 - Reliable
+8764,Hangzhou,17,168.88,0,0.0,-82.53,5,Tier 3 - Needs Coaching
+13744,Hangzhou,17,155.18,0,0.0,-92.82,5,Tier 4 - High SLA Risk
+14307,Hangzhou,17,90.94,0,0.0,-84.35,5,Tier 4 - High SLA Risk
+15441,Hangzhou,17,173.53,0,0.0,-211.88,5,Tier 4 - High SLA Risk
+441,Hangzhou,16,272.31,0,0.0,-133.38,6,Tier 1 - Elite (Top 25%)
+9438,Hangzhou,16,105.06,0,0.0,-98.94,6,Tier 3 - Needs Coaching
+14103,Hangzhou,16,101.25,0,0.0,-83.0,6,Tier 4 - High SLA Risk
+15373,Hangzhou,16,220.69,0,0.0,-76.06,6,Tier 4 - High SLA Risk
+361,Hangzhou,15,135.4,0,0.0,-91.53,7,Tier 1 - Elite (Top 25%)
+1304,Hangzhou,15,191.27,0,0.0,-75.47,7,Tier 1 - Elite (Top 25%)
+2106,Hangzhou,15,189.53,0,0.0,-71.6,7,Tier 1 - Elite (Top 25%)
+2187,Hangzhou,15,182.13,0,0.0,-85.87,7,Tier 1 - Elite (Top 25%)
+11474,Hangzhou,15,216.4,0,0.0,-104.27,7,Tier 3 - Needs Coaching
+1021,Hangzhou,14,156.86,0,0.0,-92.0,8,Tier 1 - Elite (Top 25%)
+1131,Hangzhou,14,171.79,0,0.0,-94.0,8,Tier 1 - Elite (Top 25%)
+4546,Hangzhou,14,152.29,0,0.0,-100.29,8,Tier 2 - Reliable
+5303,Hangzhou,14,217.21,0,0.0,-59.86,8,Tier 2 - Reliable
+9228,Hangzhou,14,113.21,0,0.0,-82.0,8,Tier 3 - Needs Coaching
+9900,Hangzhou,14,160.86,0,0.0,-133.0,8,Tier 3 - Needs Coaching
+10123,Hangzhou,14,147.43,0,0.0,-65.86,8,Tier 3 - Needs Coaching
+10839,Hangzhou,14,177.71,0,0.0,-228.07,8,Tier 3 - Needs Coaching
+11410,Hangzhou,14,222.5,0,0.0,-117.07,8,Tier 3 - Needs Coaching
+13851,Hangzhou,14,207.57,0,0.0,-121.43,8,Tier 4 - High SLA Risk
+14,Hangzhou,13,122.69,0,0.0,-75.38,9,Tier 1 - Elite (Top 25%)
+2050,Hangzhou,13,108.23,0,0.0,-101.69,9,Tier 1 - Elite (Top 25%)
+2690,Hangzhou,13,160.77,0,0.0,-118.46,9,Tier 1 - Elite (Top 25%)
+2768,Hangzhou,13,127.46,0,0.0,-85.85,9,Tier 1 - Elite (Top 25%)
+5074,Hangzhou,13,219.31,0,0.0,-124.46,9,Tier 2 - Reliable
+5520,Hangzhou,13,117.15,0,0.0,-68.54,9,Tier 2 - Reliable
+6775,Hangzhou,13,213.62,0,0.0,-99.69,9,Tier 2 - Reliable
+6927,Hangzhou,13,115.62,0,0.0,-99.0,9,Tier 2 - Reliable
+7539,Hangzhou,13,102.31,0,0.0,-97.69,9,Tier 2 - Reliable
+8564,Hangzhou,13,221.69,0,0.0,-224.15,9,Tier 2 - Reliable
+11130,Hangzhou,13,181.46,0,0.0,-82.46,9,Tier 3 - Needs Coaching
+12346,Hangzhou,13,207.62,0,0.0,-45.62,9,Tier 3 - Needs Coaching
+14204,Hangzhou,13,224.31,0,0.0,-100.0,9,Tier 4 - High SLA Risk
+364,Hangzhou,12,159.92,0,0.0,-108.42,10,Tier 1 - Elite (Top 25%)
+2780,Hangzhou,12,275.0,0,0.0,-88.25,10,Tier 1 - Elite (Top 25%)
+2846,Hangzhou,12,228.75,0,0.0,-70.42,10,Tier 1 - Elite (Top 25%)
+4097,Hangzhou,12,109.17,0,0.0,-50.0,10,Tier 1 - Elite (Top 25%)
+4241,Hangzhou,12,199.0,0,0.0,-76.25,10,Tier 1 - Elite (Top 25%)
+4561,Hangzhou,12,135.92,0,0.0,-110.75,10,Tier 2 - Reliable
+4720,Hangzhou,12,245.42,0,0.0,-84.17,10,Tier 2 - Reliable
+4995,Hangzhou,12,85.08,0,0.0,-140.33,10,Tier 2 - Reliable
+5941,Hangzhou,12,154.25,0,0.0,-100.42,10,Tier 2 - Reliable
+6430,Hangzhou,12,64.25,0,0.0,-85.42,10,Tier 2 - Reliable
+6617,Hangzhou,12,158.58,0,0.0,-108.42,10,Tier 2 - Reliable
+8315,Hangzhou,12,142.33,0,0.0,-88.67,10,Tier 2 - Reliable
+9960,Hangzhou,12,176.75,0,0.0,-75.75,10,Tier 3 - Needs Coaching
+10312,Hangzhou,12,89.0,0,0.0,-112.92,10,Tier 3 - Needs Coaching
+10427,Hangzhou,12,156.17,0,0.0,-113.83,10,Tier 3 - Needs Coaching
+11433,Hangzhou,12,108.33,0,0.0,-146.33,10,Tier 3 - Needs Coaching
+12168,Hangzhou,12,103.5,0,0.0,-90.83,10,Tier 3 - Needs Coaching
+14941,Hangzhou,12,175.58,0,0.0,-105.25,10,Tier 4 - High SLA Risk
+28,Hangzhou,11,113.82,0,0.0,-126.82,11,Tier 1 - Elite (Top 25%)
+174,Hangzhou,11,164.55,0,0.0,-89.91,11,Tier 1 - Elite (Top 25%)
+2911,Hangzhou,11,140.36,0,0.0,-94.09,11,Tier 1 - Elite (Top 25%)
+3554,Hangzhou,11,87.18,0,0.0,-75.0,11,Tier 1 - Elite (Top 25%)
+3909,Hangzhou,11,161.82,0,0.0,-92.45,11,Tier 1 - Elite (Top 25%)
+7847,Hangzhou,11,162.45,0,0.0,-73.55,11,Tier 2 - Reliable
+8371,Hangzhou,11,147.27,0,0.0,-128.73,11,Tier 2 - Reliable
+9132,Hangzhou,11,143.27,0,0.0,-123.91,11,Tier 3 - Needs Coaching
+14277,Hangzhou,11,136.09,0,0.0,-83.55,11,Tier 4 - High SLA Risk
+1389,Hangzhou,10,102.0,0,0.0,-164.6,12,Tier 1 - Elite (Top 25%)
+2387,Hangzhou,10,111.8,0,0.0,-89.8,12,Tier 1 - Elite (Top 25%)
+2417,Hangzhou,10,140.1,0,0.0,-69.0,12,Tier 1 - Elite (Top 25%)
+4132,Hangzhou,10,161.3,0,0.0,-94.2,12,Tier 1 - Elite (Top 25%)
+4227,Hangzhou,10,120.0,0,0.0,-78.8,12,Tier 1 - Elite (Top 25%)
+5136,Hangzhou,10,210.7,0,0.0,-85.8,12,Tier 2 - Reliable
+5153,Hangzhou,10,237.4,0,0.0,-69.2,12,Tier 2 - Reliable
+5309,Hangzhou,10,164.7,0,0.0,-91.0,12,Tier 2 - Reliable
+6251,Hangzhou,10,86.4,0,0.0,-86.3,12,Tier 2 - Reliable
+8669,Hangzhou,10,72.6,0,0.0,-92.0,12,Tier 2 - Reliable
+8846,Hangzhou,10,128.8,0,0.0,-97.9,12,Tier 3 - Needs Coaching
+8965,Hangzhou,10,180.3,0,0.0,-83.1,12,Tier 3 - Needs Coaching
+9377,Hangzhou,10,156.8,0,0.0,-104.1,12,Tier 3 - Needs Coaching
+11279,Hangzhou,10,155.7,0,0.0,-72.8,12,Tier 3 - Needs Coaching
+12475,Hangzhou,10,152.4,0,0.0,-79.4,12,Tier 3 - Needs Coaching
+12541,Hangzhou,10,151.2,0,0.0,-103.7,12,Tier 3 - Needs Coaching
+12802,Hangzhou,10,205.6,0,0.0,-93.3,12,Tier 3 - Needs Coaching
+13941,Hangzhou,10,159.2,0,0.0,-90.1,12,Tier 4 - High SLA Risk
+14070,Hangzhou,10,167.4,0,0.0,-93.1,12,Tier 4 - High SLA Risk
+14448,Hangzhou,10,140.2,0,0.0,-36.0,12,Tier 4 - High SLA Risk
+14696,Hangzhou,10,98.9,0,0.0,-97.3,12,Tier 4 - High SLA Risk
+15060,Hangzhou,10,96.1,0,0.0,-113.8,12,Tier 4 - High SLA Risk
+154,Hangzhou,9,142.44,0,0.0,-121.78,13,Tier 1 - Elite (Top 25%)
+366,Hangzhou,9,100.89,0,0.0,-92.0,13,Tier 1 - Elite (Top 25%)
+476,Hangzhou,9,101.56,0,0.0,-81.44,13,Tier 1 - Elite (Top 25%)
+890,Hangzhou,9,68.78,0,0.0,-76.33,13,Tier 1 - Elite (Top 25%)
+1911,Hangzhou,9,111.56,0,0.0,-93.44,13,Tier 1 - Elite (Top 25%)
+3229,Hangzhou,9,165.22,0,0.0,-201.33,13,Tier 1 - Elite (Top 25%)
+4179,Hangzhou,9,183.22,0,0.0,-80.22,13,Tier 1 - Elite (Top 25%)
+4617,Hangzhou,9,78.44,0,0.0,-76.56,13,Tier 2 - Reliable
+4618,Hangzhou,9,142.78,0,0.0,-93.89,13,Tier 2 - Reliable
+5175,Hangzhou,9,230.22,0,0.0,-78.33,13,Tier 2 - Reliable
+5681,Hangzhou,9,131.33,0,0.0,-80.78,13,Tier 2 - Reliable
+6019,Hangzhou,9,84.22,0,0.0,-121.56,13,Tier 2 - Reliable
+7115,Hangzhou,9,112.22,0,0.0,-86.0,13,Tier 2 - Reliable
+7353,Hangzhou,9,158.44,0,0.0,-80.22,13,Tier 2 - Reliable
+7427,Hangzhou,9,150.0,0,0.0,-64.22,13,Tier 2 - Reliable
+8182,Hangzhou,9,226.11,0,0.0,-68.78,13,Tier 2 - Reliable
+8264,Hangzhou,9,133.11,0,0.0,-97.22,13,Tier 2 - Reliable
+8437,Hangzhou,9,96.22,0,0.0,-111.67,13,Tier 2 - Reliable
+8959,Hangzhou,9,208.44,0,0.0,-105.56,13,Tier 3 - Needs Coaching
+8982,Hangzhou,9,121.44,0,0.0,-77.89,13,Tier 3 - Needs Coaching
+9425,Hangzhou,9,99.11,0,0.0,-67.44,13,Tier 3 - Needs Coaching
+9462,Hangzhou,9,342.56,0,0.0,-78.44,13,Tier 3 - Needs Coaching
+11568,Hangzhou,9,135.67,0,0.0,-64.22,13,Tier 3 - Needs Coaching
+11705,Hangzhou,9,111.0,0,0.0,-97.67,13,Tier 3 - Needs Coaching
+12596,Hangzhou,9,254.89,0,0.0,-59.0,13,Tier 3 - Needs Coaching
+12636,Hangzhou,9,245.22,0,0.0,-113.89,13,Tier 3 - Needs Coaching
+14266,Hangzhou,9,122.89,0,0.0,-107.44,13,Tier 4 - High SLA Risk
+14746,Hangzhou,9,256.78,0,0.0,-91.44,13,Tier 4 - High SLA Risk
+15989,Hangzhou,9,256.11,0,0.0,-153.78,13,Tier 4 - High SLA Risk
+467,Hangzhou,8,179.75,0,0.0,-215.5,14,Tier 1 - Elite (Top 25%)
+691,Hangzhou,8,127.75,0,0.0,-98.13,14,Tier 1 - Elite (Top 25%)
+2319,Hangzhou,8,140.75,0,0.0,-83.63,14,Tier 1 - Elite (Top 25%)
+3276,Hangzhou,8,202.75,0,0.0,-66.38,14,Tier 1 - Elite (Top 25%)
+3718,Hangzhou,8,119.88,0,0.0,-60.13,14,Tier 1 - Elite (Top 25%)
+4432,Hangzhou,8,146.0,0,0.0,-74.88,14,Tier 1 - Elite (Top 25%)
+4848,Hangzhou,8,173.0,0,0.0,-97.13,14,Tier 2 - Reliable
+5199,Hangzhou,8,131.13,0,0.0,-97.63,14,Tier 2 - Reliable
+5787,Hangzhou,8,121.63,0,0.0,-69.0,14,Tier 2 - Reliable
+6239,Hangzhou,8,107.63,0,0.0,-82.5,14,Tier 2 - Reliable
+7832,Hangzhou,8,338.75,0,0.0,-81.88,14,Tier 2 - Reliable
+11719,Hangzhou,8,278.88,0,0.0,-59.13,14,Tier 3 - Needs Coaching
+12141,Hangzhou,8,179.5,0,0.0,-85.13,14,Tier 3 - Needs Coaching
+12265,Hangzhou,8,128.5,0,0.0,-75.75,14,Tier 3 - Needs Coaching
+12524,Hangzhou,8,187.38,0,0.0,-87.75,14,Tier 3 - Needs Coaching
+13301,Hangzhou,8,125.25,0,0.0,-118.75,14,Tier 3 - Needs Coaching
+13847,Hangzhou,8,348.38,0,0.0,-79.0,14,Tier 4 - High SLA Risk
+13894,Hangzhou,8,162.88,0,0.0,-67.75,14,Tier 4 - High SLA Risk
+14982,Hangzhou,8,117.75,0,0.0,-74.5,14,Tier 4 - High SLA Risk
+15098,Hangzhou,8,97.0,0,0.0,-99.75,14,Tier 4 - High SLA Risk
+15289,Hangzhou,8,240.88,0,0.0,-64.13,14,Tier 4 - High SLA Risk
+15531,Hangzhou,8,147.5,0,0.0,-99.5,14,Tier 4 - High SLA Risk
+191,Hangzhou,7,224.57,0,0.0,-45.0,15,Tier 1 - Elite (Top 25%)
+1563,Hangzhou,7,159.86,0,0.0,-49.0,15,Tier 1 - Elite (Top 25%)
+2879,Hangzhou,7,103.29,0,0.0,-81.29,15,Tier 1 - Elite (Top 25%)
+3426,Hangzhou,7,201.57,0,0.0,-72.43,15,Tier 1 - Elite (Top 25%)
+3517,Hangzhou,7,219.57,0,0.0,-102.14,15,Tier 1 - Elite (Top 25%)
+4541,Hangzhou,7,229.29,0,0.0,-88.14,15,Tier 2 - Reliable
+5780,Hangzhou,7,83.71,0,0.0,-123.71,15,Tier 2 - Reliable
+6830,Hangzhou,7,127.86,0,0.0,-77.0,15,Tier 2 - Reliable
+6975,Hangzhou,7,86.29,0,0.0,-71.71,15,Tier 2 - Reliable
+8952,Hangzhou,7,109.57,0,0.0,-87.57,15,Tier 3 - Needs Coaching
+10465,Hangzhou,7,127.43,0,0.0,-100.0,15,Tier 3 - Needs Coaching
+10859,Hangzhou,7,111.43,0,0.0,-110.57,15,Tier 3 - Needs Coaching
+11288,Hangzhou,7,130.0,0,0.0,-67.57,15,Tier 3 - Needs Coaching
+11400,Hangzhou,7,146.57,0,0.0,-61.14,15,Tier 3 - Needs Coaching
+11415,Hangzhou,7,263.14,0,0.0,-71.71,15,Tier 3 - Needs Coaching
+11540,Hangzhou,7,159.57,0,0.0,-55.71,15,Tier 3 - Needs Coaching
+11898,Hangzhou,7,125.29,0,0.0,-124.43,15,Tier 3 - Needs Coaching
+11901,Hangzhou,7,86.29,0,0.0,-88.57,15,Tier 3 - Needs Coaching
+12030,Hangzhou,7,253.57,0,0.0,-64.71,15,Tier 3 - Needs Coaching
+12093,Hangzhou,7,119.14,0,0.0,-83.86,15,Tier 3 - Needs Coaching
+12408,Hangzhou,7,119.14,0,0.0,-60.43,15,Tier 3 - Needs Coaching
+12627,Hangzhou,7,131.57,0,0.0,-54.71,15,Tier 3 - Needs Coaching
+13582,Hangzhou,7,183.0,0,0.0,-68.86,15,Tier 4 - High SLA Risk
+14353,Hangzhou,7,146.0,0,0.0,-87.71,15,Tier 4 - High SLA Risk
+15399,Hangzhou,7,193.0,0,0.0,-86.57,15,Tier 4 - High SLA Risk
+76,Hangzhou,6,199.83,0,0.0,-103.5,16,Tier 1 - Elite (Top 25%)
+268,Hangzhou,6,137.0,0,0.0,-46.5,16,Tier 1 - Elite (Top 25%)
+509,Hangzhou,6,230.83,0,0.0,-45.33,16,Tier 1 - Elite (Top 25%)
+659,Hangzhou,6,305.67,0,0.0,-95.67,16,Tier 1 - Elite (Top 25%)
+1050,Hangzhou,6,121.67,0,0.0,-60.83,16,Tier 1 - Elite (Top 25%)
+1281,Hangzhou,6,127.0,0,0.0,-86.5,16,Tier 1 - Elite (Top 25%)
+2711,Hangzhou,6,142.17,0,0.0,-53.83,16,Tier 1 - Elite (Top 25%)
+4447,Hangzhou,6,137.5,0,0.0,-93.33,16,Tier 2 - Reliable
+5211,Hangzhou,6,198.0,0,0.0,-100.33,16,Tier 2 - Reliable
+5325,Hangzhou,6,176.0,0,0.0,-94.17,16,Tier 2 - Reliable
+5747,Hangzhou,6,143.5,0,0.0,-89.83,16,Tier 2 - Reliable
+5808,Hangzhou,6,157.67,0,0.0,-57.67,16,Tier 2 - Reliable
+5933,Hangzhou,6,145.83,0,0.0,-108.33,16,Tier 2 - Reliable
+6092,Hangzhou,6,320.17,0,0.0,-81.67,16,Tier 2 - Reliable
+6208,Hangzhou,6,197.5,0,0.0,-57.33,16,Tier 2 - Reliable
+6853,Hangzhou,6,143.83,0,0.0,-102.83,16,Tier 2 - Reliable
+7425,Hangzhou,6,144.67,0,0.0,-89.33,16,Tier 2 - Reliable
+7798,Hangzhou,6,267.67,0,0.0,-120.5,16,Tier 2 - Reliable
+7870,Hangzhou,6,125.5,0,0.0,-91.17,16,Tier 2 - Reliable
+7878,Hangzhou,6,192.83,0,0.0,-69.33,16,Tier 2 - Reliable
+8080,Hangzhou,6,248.17,0,0.0,-116.17,16,Tier 2 - Reliable
+8409,Hangzhou,6,264.5,0,0.0,-60.83,16,Tier 2 - Reliable
+8433,Hangzhou,6,89.17,0,0.0,-100.67,16,Tier 2 - Reliable
+8487,Hangzhou,6,116.17,0,0.0,-96.67,16,Tier 2 - Reliable
+8938,Hangzhou,6,129.17,0,0.0,-95.5,16,Tier 3 - Needs Coaching
+9120,Hangzhou,6,122.0,0,0.0,-99.0,16,Tier 3 - Needs Coaching
+9415,Hangzhou,6,118.17,0,0.0,-322.17,16,Tier 3 - Needs Coaching
+9881,Hangzhou,6,75.5,0,0.0,-118.0,16,Tier 3 - Needs Coaching
+9970,Hangzhou,6,246.5,0,0.0,-65.33,16,Tier 3 - Needs Coaching
+10406,Hangzhou,6,266.67,0,0.0,-92.0,16,Tier 3 - Needs Coaching
+10471,Hangzhou,6,190.0,0,0.0,-128.83,16,Tier 3 - Needs Coaching
+11217,Hangzhou,6,120.33,0,0.0,-82.5,16,Tier 3 - Needs Coaching
+12687,Hangzhou,6,165.0,0,0.0,-101.17,16,Tier 3 - Needs Coaching
+13097,Hangzhou,6,253.0,0,0.0,-139.83,16,Tier 3 - Needs Coaching
+13952,Hangzhou,6,106.67,0,0.0,-64.33,16,Tier 4 - High SLA Risk
+14330,Hangzhou,6,138.0,0,0.0,-53.83,16,Tier 4 - High SLA Risk
+16014,Hangzhou,6,140.33,0,0.0,-93.83,16,Tier 4 - High SLA Risk
+721,Hangzhou,5,361.0,0,0.0,-78.6,17,Tier 1 - Elite (Top 25%)
+751,Hangzhou,5,217.4,0,0.0,-78.4,17,Tier 1 - Elite (Top 25%)
+969,Hangzhou,5,88.0,0,0.0,-106.8,17,Tier 1 - Elite (Top 25%)
+1083,Hangzhou,5,110.2,0,0.0,-72.4,17,Tier 1 - Elite (Top 25%)
+1124,Hangzhou,5,117.4,0,0.0,-67.6,17,Tier 1 - Elite (Top 25%)
+1166,Hangzhou,5,141.6,0,0.0,-90.2,17,Tier 1 - Elite (Top 25%)
+1696,Hangzhou,5,118.6,0,0.0,-86.6,17,Tier 1 - Elite (Top 25%)
+2201,Hangzhou,5,135.8,0,0.0,-90.0,17,Tier 1 - Elite (Top 25%)
+2898,Hangzhou,5,249.2,0,0.0,-106.2,17,Tier 1 - Elite (Top 25%)
+2928,Hangzhou,5,135.2,0,0.0,-85.8,17,Tier 1 - Elite (Top 25%)
+2987,Hangzhou,5,215.2,0,0.0,-95.4,17,Tier 1 - Elite (Top 25%)
+3147,Hangzhou,5,68.0,0,0.0,-82.4,17,Tier 1 - Elite (Top 25%)
+3284,Hangzhou,5,103.2,0,0.0,-130.2,17,Tier 1 - Elite (Top 25%)
+3572,Hangzhou,5,80.4,0,0.0,-95.0,17,Tier 1 - Elite (Top 25%)
+4291,Hangzhou,5,331.2,0,0.0,-79.4,17,Tier 1 - Elite (Top 25%)
+4407,Hangzhou,5,82.4,0,0.0,-82.4,17,Tier 1 - Elite (Top 25%)
+4833,Hangzhou,5,204.0,0,0.0,-96.0,17,Tier 2 - Reliable
+4936,Hangzhou,5,231.8,0,0.0,-71.0,17,Tier 2 - Reliable
+5662,Hangzhou,5,104.2,0,0.0,-181.8,17,Tier 2 - Reliable
+6000,Hangzhou,5,116.4,0,0.0,-153.4,17,Tier 2 - Reliable
+6014,Hangzhou,5,105.6,0,0.0,-93.8,17,Tier 2 - Reliable
+6276,Hangzhou,5,203.8,0,0.0,-81.2,17,Tier 2 - Reliable
+6968,Hangzhou,5,101.8,0,0.0,-68.0,17,Tier 2 - Reliable
+7090,Hangzhou,5,187.6,0,0.0,-63.0,17,Tier 2 - Reliable
+7405,Hangzhou,5,241.8,0,0.0,-77.8,17,Tier 2 - Reliable
+7796,Hangzhou,5,193.8,0,0.0,-97.0,17,Tier 2 - Reliable
+8494,Hangzhou,5,190.8,0,0.0,-51.0,17,Tier 2 - Reliable
+9174,Hangzhou,5,198.4,0,0.0,-86.2,17,Tier 3 - Needs Coaching
+9455,Hangzhou,5,123.2,0,0.0,-38.4,17,Tier 3 - Needs Coaching
+9542,Hangzhou,5,177.2,0,0.0,-133.0,17,Tier 3 - Needs Coaching
+10242,Hangzhou,5,112.2,0,0.0,-80.8,17,Tier 3 - Needs Coaching
+10770,Hangzhou,5,79.2,0,0.0,-104.2,17,Tier 3 - Needs Coaching
+10992,Hangzhou,5,107.4,0,0.0,-56.6,17,Tier 3 - Needs Coaching
+11123,Hangzhou,5,88.6,0,0.0,-80.6,17,Tier 3 - Needs Coaching
+11233,Hangzhou,5,276.0,0,0.0,-464.8,17,Tier 3 - Needs Coaching
+11419,Hangzhou,5,118.6,0,0.0,-53.8,17,Tier 3 - Needs Coaching
+11808,Hangzhou,5,156.4,0,0.0,-133.6,17,Tier 3 - Needs Coaching
+13258,Hangzhou,5,72.4,0,0.0,-167.4,17,Tier 3 - Needs Coaching
+14316,Hangzhou,5,151.6,0,0.0,-93.2,17,Tier 4 - High SLA Risk
+14371,Hangzhou,5,149.6,0,0.0,-54.8,17,Tier 4 - High SLA Risk
+14772,Hangzhou,5,105.6,0,0.0,-92.2,17,Tier 4 - High SLA Risk
+15009,Hangzhou,5,72.8,0,0.0,-87.0,17,Tier 4 - High SLA Risk
+15240,Hangzhou,5,106.8,0,0.0,-79.6,17,Tier 4 - High SLA Risk
+15311,Hangzhou,5,151.0,0,0.0,-63.0,17,Tier 4 - High SLA Risk
+15315,Hangzhou,5,453.4,0,0.0,-89.0,17,Tier 4 - High SLA Risk
+8606,Hangzhou,20,142.15,1,5.0,-95.35,18,Tier 4 - High SLA Risk
+13293,Hangzhou,20,144.75,1,5.0,-70.15,18,Tier 4 - High SLA Risk
+7059,Hangzhou,17,232.71,1,5.88,-79.06,19,Tier 4 - High SLA Risk
+3253,Hangzhou,15,160.4,1,6.67,-68.93,20,Tier 4 - High SLA Risk
+4497,Hangzhou,15,126.93,1,6.67,-59.73,20,Tier 4 - High SLA Risk
+2225,Hangzhou,14,162.71,1,7.14,-111.93,21,Tier 4 - High SLA Risk
+3309,Hangzhou,14,259.36,1,7.14,-80.0,21,Tier 4 - High SLA Risk
+8691,Hangzhou,14,153.64,1,7.14,-78.57,21,Tier 4 - High SLA Risk
+8717,Hangzhou,13,203.0,1,7.69,-55.15,22,Tier 4 - High SLA Risk
+13539,Hangzhou,13,287.85,1,7.69,-69.77,22,Tier 4 - High SLA Risk
+2157,Hangzhou,12,180.58,1,8.33,-64.67,23,Tier 4 - High SLA Risk
+4642,Hangzhou,12,194.83,1,8.33,-52.17,23,Tier 4 - High SLA Risk
+8482,Hangzhou,11,197.09,1,9.09,-101.09,24,Tier 4 - High SLA Risk
+12059,Hangzhou,11,118.27,1,9.09,-58.0,24,Tier 4 - High SLA Risk
+5794,Hangzhou,10,73.8,1,10.0,-104.8,25,Tier 4 - High SLA Risk
+8257,Hangzhou,10,133.1,1,10.0,-64.3,25,Tier 4 - High SLA Risk
+15706,Hangzhou,10,192.4,1,10.0,-75.1,25,Tier 4 - High SLA Risk
+3346,Hangzhou,9,247.89,1,11.11,-86.56,26,Tier 4 - High SLA Risk
+8213,Hangzhou,9,309.22,1,11.11,-39.22,26,Tier 4 - High SLA Risk
+2735,Hangzhou,8,283.0,1,12.5,-22.25,27,Tier 4 - High SLA Risk
+3573,Hangzhou,8,165.25,1,12.5,-57.63,27,Tier 4 - High SLA Risk
+6371,Hangzhou,8,215.88,1,12.5,-58.38,27,Tier 4 - High SLA Risk
+10927,Hangzhou,8,180.25,1,12.5,-57.5,27,Tier 4 - High SLA Risk
+14487,Hangzhou,8,119.13,1,12.5,-49.63,27,Tier 4 - High SLA Risk
+5146,Hangzhou,7,167.71,1,14.29,-98.57,28,Tier 4 - High SLA Risk
+6994,Hangzhou,7,102.86,1,14.29,-65.29,28,Tier 4 - High SLA Risk
+13311,Hangzhou,7,145.29,1,14.29,-54.86,28,Tier 4 - High SLA Risk
+10583,Hangzhou,6,89.33,1,16.67,-65.67,29,Tier 4 - High SLA Risk
+10698,Hangzhou,6,255.83,1,16.67,-95.0,29,Tier 4 - High SLA Risk
+12714,Hangzhou,6,276.0,1,16.67,-42.33,29,Tier 4 - High SLA Risk
+14400,Hangzhou,6,176.5,1,16.67,-48.83,29,Tier 4 - High SLA Risk
+11280,Hangzhou,5,120.2,1,20.0,-95.6,30,Tier 4 - High SLA Risk
+12148,Hangzhou,9,137.11,2,22.22,-24.44,31,Tier 4 - High SLA Risk
+14722,Hangzhou,5,166.8,2,40.0,-20.4,32,Tier 4 - High SLA Risk
+2738,Jilin,16,101.25,0,0.0,-96.63,1,Tier 2 - Reliable
+10781,Jilin,16,175.56,0,0.0,-188.13,1,Tier 3 - Needs Coaching
+5969,Jilin,15,104.47,0,0.0,-171.33,2,Tier 2 - Reliable
+9797,Jilin,14,133.0,0,0.0,-150.93,3,Tier 3 - Needs Coaching
+1090,Jilin,13,96.08,0,0.0,-201.62,4,Tier 1 - Elite (Top 25%)
+199,Jilin,12,65.25,0,0.0,-174.58,5,Tier 1 - Elite (Top 25%)
+788,Jilin,12,138.92,0,0.0,-76.67,5,Tier 1 - Elite (Top 25%)
+682,Jilin,11,143.64,0,0.0,-274.45,6,Tier 1 - Elite (Top 25%)
+4165,Jilin,10,151.5,0,0.0,-131.7,7,Tier 2 - Reliable
+6550,Jilin,10,104.8,0,0.0,-265.7,7,Tier 3 - Needs Coaching
+87,Jilin,9,117.89,0,0.0,-177.0,8,Tier 1 - Elite (Top 25%)
+7635,Jilin,9,239.44,0,0.0,-123.0,8,Tier 3 - Needs Coaching
+10140,Jilin,9,196.33,0,0.0,-91.78,8,Tier 3 - Needs Coaching
+1635,Jilin,8,62.38,0,0.0,-92.5,9,Tier 1 - Elite (Top 25%)
+4281,Jilin,8,218.75,0,0.0,-188.25,9,Tier 2 - Reliable
+9350,Jilin,8,79.5,0,0.0,-225.63,9,Tier 3 - Needs Coaching
+10779,Jilin,8,298.25,0,0.0,-111.63,9,Tier 3 - Needs Coaching
+11476,Jilin,8,43.0,0,0.0,-93.5,9,Tier 4 - High SLA Risk
+5591,Jilin,7,57.29,0,0.0,-242.43,10,Tier 2 - Reliable
+7530,Jilin,7,93.57,0,0.0,-139.57,10,Tier 3 - Needs Coaching
+11731,Jilin,7,81.43,0,0.0,-98.86,10,Tier 4 - High SLA Risk
+12868,Jilin,7,137.86,0,0.0,-210.71,10,Tier 4 - High SLA Risk
+13203,Jilin,7,85.57,0,0.0,-74.0,10,Tier 4 - High SLA Risk
+2215,Jilin,6,87.67,0,0.0,-84.17,11,Tier 1 - Elite (Top 25%)
+2723,Jilin,6,270.33,0,0.0,-83.33,11,Tier 1 - Elite (Top 25%)
+3363,Jilin,6,177.83,0,0.0,-93.5,11,Tier 2 - Reliable
+3591,Jilin,6,67.83,0,0.0,-102.83,11,Tier 2 - Reliable
+10902,Jilin,6,113.67,0,0.0,-102.5,11,Tier 4 - High SLA Risk
+13877,Jilin,6,157.5,0,0.0,-372.0,11,Tier 4 - High SLA Risk
+2119,Jilin,5,210.0,0,0.0,-678.2,12,Tier 1 - Elite (Top 25%)
+3029,Jilin,5,159.6,0,0.0,-89.2,12,Tier 2 - Reliable
+3083,Jilin,5,382.8,0,0.0,-236.8,12,Tier 2 - Reliable
+8983,Jilin,5,160.0,0,0.0,-263.8,12,Tier 3 - Needs Coaching
+11576,Jilin,5,156.6,0,0.0,-419.4,12,Tier 4 - High SLA Risk
+14171,Jilin,5,222.2,0,0.0,-137.2,12,Tier 4 - High SLA Risk
+15968,Jilin,5,152.4,0,0.0,-256.8,12,Tier 4 - High SLA Risk
+7716,Shanghai,19,153.21,0,0.0,-108.79,1,Tier 2 - Reliable
+373,Shanghai,15,96.93,0,0.0,-149.4,2,Tier 1 - Elite (Top 25%)
+4397,Shanghai,15,127.67,0,0.0,-88.53,2,Tier 1 - Elite (Top 25%)
+10580,Shanghai,15,180.73,0,0.0,-66.2,2,Tier 3 - Needs Coaching
+675,Shanghai,14,150.07,0,0.0,-66.14,3,Tier 1 - Elite (Top 25%)
+791,Shanghai,14,133.5,0,0.0,-99.43,3,Tier 1 - Elite (Top 25%)
+3595,Shanghai,14,97.36,0,0.0,-119.57,3,Tier 1 - Elite (Top 25%)
+3824,Shanghai,14,312.93,0,0.0,-62.93,3,Tier 1 - Elite (Top 25%)
+4837,Shanghai,14,301.14,0,0.0,-100.5,3,Tier 2 - Reliable
+8843,Shanghai,14,103.29,0,0.0,-89.57,3,Tier 3 - Needs Coaching
+9371,Shanghai,14,112.93,0,0.0,-99.29,3,Tier 3 - Needs Coaching
+10622,Shanghai,14,118.71,0,0.0,-83.93,3,Tier 3 - Needs Coaching
+14030,Shanghai,14,126.36,0,0.0,-123.21,3,Tier 4 - High SLA Risk
+1909,Shanghai,13,248.31,0,0.0,-93.23,4,Tier 1 - Elite (Top 25%)
+8088,Shanghai,13,196.23,0,0.0,-58.69,4,Tier 2 - Reliable
+9393,Shanghai,13,143.85,0,0.0,-84.46,4,Tier 3 - Needs Coaching
+12509,Shanghai,13,162.92,0,0.0,-136.31,4,Tier 3 - Needs Coaching
+379,Shanghai,12,180.08,0,0.0,-109.83,5,Tier 1 - Elite (Top 25%)
+411,Shanghai,12,132.25,0,0.0,-128.5,5,Tier 1 - Elite (Top 25%)
+3275,Shanghai,12,252.58,0,0.0,-76.83,5,Tier 1 - Elite (Top 25%)
+3315,Shanghai,12,302.92,0,0.0,-64.75,5,Tier 1 - Elite (Top 25%)
+6531,Shanghai,12,140.25,0,0.0,-95.83,5,Tier 2 - Reliable
+8107,Shanghai,12,109.5,0,0.0,-92.0,5,Tier 2 - Reliable
+8116,Shanghai,12,140.75,0,0.0,-90.92,5,Tier 2 - Reliable
+8138,Shanghai,12,204.58,0,0.0,-80.42,5,Tier 2 - Reliable
+9045,Shanghai,12,114.08,0,0.0,-105.58,5,Tier 3 - Needs Coaching
+12226,Shanghai,12,105.58,0,0.0,-77.58,5,Tier 3 - Needs Coaching
+13332,Shanghai,12,149.67,0,0.0,-100.08,5,Tier 3 - Needs Coaching
+13578,Shanghai,12,223.42,0,0.0,-75.42,5,Tier 4 - High SLA Risk
+13843,Shanghai,12,289.25,0,0.0,-83.75,5,Tier 4 - High SLA Risk
+478,Shanghai,11,201.0,0,0.0,-69.73,6,Tier 1 - Elite (Top 25%)
+855,Shanghai,11,87.09,0,0.0,-123.73,6,Tier 1 - Elite (Top 25%)
+3021,Shanghai,11,63.91,0,0.0,-118.55,6,Tier 1 - Elite (Top 25%)
+3098,Shanghai,11,229.09,0,0.0,-86.27,6,Tier 1 - Elite (Top 25%)
+5073,Shanghai,11,196.82,0,0.0,-74.27,6,Tier 2 - Reliable
+6337,Shanghai,11,196.91,0,0.0,-81.36,6,Tier 2 - Reliable
+6825,Shanghai,11,114.27,0,0.0,-90.36,6,Tier 2 - Reliable
+7409,Shanghai,11,302.64,0,0.0,-80.36,6,Tier 2 - Reliable
+7482,Shanghai,11,148.91,0,0.0,-81.18,6,Tier 2 - Reliable
+7700,Shanghai,11,124.18,0,0.0,-107.18,6,Tier 2 - Reliable
+8006,Shanghai,11,205.73,0,0.0,-75.64,6,Tier 2 - Reliable
+9824,Shanghai,11,120.64,0,0.0,-65.73,6,Tier 3 - Needs Coaching
+10031,Shanghai,11,130.27,0,0.0,-107.45,6,Tier 3 - Needs Coaching
+10757,Shanghai,11,179.82,0,0.0,-78.18,6,Tier 3 - Needs Coaching
+11230,Shanghai,11,292.64,0,0.0,-78.0,6,Tier 3 - Needs Coaching
+12540,Shanghai,11,130.55,0,0.0,-98.45,6,Tier 3 - Needs Coaching
+13865,Shanghai,11,171.0,0,0.0,-87.18,6,Tier 4 - High SLA Risk
+14059,Shanghai,11,233.91,0,0.0,-70.91,6,Tier 4 - High SLA Risk
+14708,Shanghai,11,222.09,0,0.0,-90.0,6,Tier 4 - High SLA Risk
+2029,Shanghai,10,177.5,0,0.0,-80.7,7,Tier 1 - Elite (Top 25%)
+3251,Shanghai,10,117.4,0,0.0,-99.5,7,Tier 1 - Elite (Top 25%)
+3252,Shanghai,10,88.6,0,0.0,-116.5,7,Tier 1 - Elite (Top 25%)
+3326,Shanghai,10,128.8,0,0.0,-108.0,7,Tier 1 - Elite (Top 25%)
+3878,Shanghai,10,185.6,0,0.0,-107.5,7,Tier 1 - Elite (Top 25%)
+4480,Shanghai,10,190.1,0,0.0,-111.5,7,Tier 1 - Elite (Top 25%)
+7426,Shanghai,10,111.4,0,0.0,-86.3,7,Tier 2 - Reliable
+7552,Shanghai,10,290.5,0,0.0,-82.3,7,Tier 2 - Reliable
+8220,Shanghai,10,179.2,0,0.0,-80.1,7,Tier 2 - Reliable
+8956,Shanghai,10,273.2,0,0.0,-66.5,7,Tier 3 - Needs Coaching
+9280,Shanghai,10,215.7,0,0.0,-83.0,7,Tier 3 - Needs Coaching
+10408,Shanghai,10,96.8,0,0.0,-125.1,7,Tier 3 - Needs Coaching
+12294,Shanghai,10,251.9,0,0.0,-95.5,7,Tier 3 - Needs Coaching
+12519,Shanghai,10,162.6,0,0.0,-62.9,7,Tier 3 - Needs Coaching
+13691,Shanghai,10,116.4,0,0.0,-70.1,7,Tier 4 - High SLA Risk
+15024,Shanghai,10,92.0,0,0.0,-107.3,7,Tier 4 - High SLA Risk
+1000,Shanghai,9,104.56,0,0.0,-88.78,8,Tier 1 - Elite (Top 25%)
+1086,Shanghai,9,158.44,0,0.0,-82.44,8,Tier 1 - Elite (Top 25%)
+2250,Shanghai,9,128.67,0,0.0,-116.78,8,Tier 1 - Elite (Top 25%)
+3847,Shanghai,9,169.22,0,0.0,-75.22,8,Tier 1 - Elite (Top 25%)
+5638,Shanghai,9,284.67,0,0.0,-101.67,8,Tier 2 - Reliable
+8197,Shanghai,9,59.89,0,0.0,-115.89,8,Tier 2 - Reliable
+8322,Shanghai,9,121.11,0,0.0,-155.33,8,Tier 2 - Reliable
+8418,Shanghai,9,266.78,0,0.0,-97.56,8,Tier 2 - Reliable
+8701,Shanghai,9,87.67,0,0.0,-123.33,8,Tier 2 - Reliable
+9530,Shanghai,9,155.11,0,0.0,-79.11,8,Tier 3 - Needs Coaching
+11636,Shanghai,9,91.67,0,0.0,-118.78,8,Tier 3 - Needs Coaching
+11904,Shanghai,9,222.78,0,0.0,-104.67,8,Tier 3 - Needs Coaching
+15811,Shanghai,9,161.78,0,0.0,-68.11,8,Tier 4 - High SLA Risk
+2192,Shanghai,8,156.0,0,0.0,-38.75,9,Tier 1 - Elite (Top 25%)
+3272,Shanghai,8,322.5,0,0.0,-167.13,9,Tier 1 - Elite (Top 25%)
+6924,Shanghai,8,283.75,0,0.0,-78.5,9,Tier 2 - Reliable
+7324,Shanghai,8,67.25,0,0.0,-127.88,9,Tier 2 - Reliable
+7364,Shanghai,8,50.88,0,0.0,-158.75,9,Tier 2 - Reliable
+7501,Shanghai,8,109.25,0,0.0,-71.13,9,Tier 2 - Reliable
+8404,Shanghai,8,124.38,0,0.0,-133.13,9,Tier 2 - Reliable
+8733,Shanghai,8,237.13,0,0.0,-78.75,9,Tier 2 - Reliable
+9106,Shanghai,8,149.25,0,0.0,-100.5,9,Tier 3 - Needs Coaching
+9235,Shanghai,8,147.75,0,0.0,-134.38,9,Tier 3 - Needs Coaching
+10304,Shanghai,8,140.13,0,0.0,-103.75,9,Tier 3 - Needs Coaching
+12647,Shanghai,8,221.63,0,0.0,-76.25,9,Tier 3 - Needs Coaching
+14324,Shanghai,8,102.88,0,0.0,-92.5,9,Tier 4 - High SLA Risk
+14790,Shanghai,8,104.13,0,0.0,-86.88,9,Tier 4 - High SLA Risk
+15341,Shanghai,8,131.13,0,0.0,-90.88,9,Tier 4 - High SLA Risk
+2612,Shanghai,7,86.57,0,0.0,-110.57,10,Tier 1 - Elite (Top 25%)
+2969,Shanghai,7,338.14,0,0.0,-79.29,10,Tier 1 - Elite (Top 25%)
+4027,Shanghai,7,155.71,0,0.0,-100.71,10,Tier 1 - Elite (Top 25%)
+4135,Shanghai,7,158.57,0,0.0,-81.0,10,Tier 1 - Elite (Top 25%)
+4494,Shanghai,7,100.57,0,0.0,-103.14,10,Tier 1 - Elite (Top 25%)
+4830,Shanghai,7,179.0,0,0.0,-84.29,10,Tier 2 - Reliable
+5117,Shanghai,7,217.71,0,0.0,-79.0,10,Tier 2 - Reliable
+5937,Shanghai,7,149.57,0,0.0,-90.29,10,Tier 2 - Reliable
+8122,Shanghai,7,123.86,0,0.0,-74.0,10,Tier 2 - Reliable
+8430,Shanghai,7,122.14,0,0.0,-78.29,10,Tier 2 - Reliable
+8744,Shanghai,7,140.14,0,0.0,-86.86,10,Tier 2 - Reliable
+8792,Shanghai,7,168.29,0,0.0,-88.0,10,Tier 2 - Reliable
+9101,Shanghai,7,140.14,0,0.0,-91.86,10,Tier 3 - Needs Coaching
+9532,Shanghai,7,76.43,0,0.0,-124.0,10,Tier 3 - Needs Coaching
+10426,Shanghai,7,110.29,0,0.0,-96.43,10,Tier 3 - Needs Coaching
+10709,Shanghai,7,85.0,0,0.0,-99.86,10,Tier 3 - Needs Coaching
+11311,Shanghai,7,108.0,0,0.0,-124.0,10,Tier 3 - Needs Coaching
+12834,Shanghai,7,168.14,0,0.0,-115.43,10,Tier 3 - Needs Coaching
+13722,Shanghai,7,205.71,0,0.0,-79.14,10,Tier 4 - High SLA Risk
+14668,Shanghai,7,250.14,0,0.0,-98.0,10,Tier 4 - High SLA Risk
+14703,Shanghai,7,127.71,0,0.0,-51.29,10,Tier 4 - High SLA Risk
+15800,Shanghai,7,151.57,0,0.0,-113.86,10,Tier 4 - High SLA Risk
+588,Shanghai,6,110.67,0,0.0,-104.0,11,Tier 1 - Elite (Top 25%)
+1296,Shanghai,6,256.0,0,0.0,-81.17,11,Tier 1 - Elite (Top 25%)
+1929,Shanghai,6,162.33,0,0.0,-63.83,11,Tier 1 - Elite (Top 25%)
+2120,Shanghai,6,101.83,0,0.0,-105.0,11,Tier 1 - Elite (Top 25%)
+2348,Shanghai,6,194.83,0,0.0,-68.5,11,Tier 1 - Elite (Top 25%)
+3749,Shanghai,6,193.5,0,0.0,-42.83,11,Tier 1 - Elite (Top 25%)
+5702,Shanghai,6,71.83,0,0.0,-101.17,11,Tier 2 - Reliable
+5749,Shanghai,6,99.33,0,0.0,-129.67,11,Tier 2 - Reliable
+6429,Shanghai,6,151.0,0,0.0,-62.83,11,Tier 2 - Reliable
+9125,Shanghai,6,116.0,0,0.0,-128.33,11,Tier 3 - Needs Coaching
+9442,Shanghai,6,152.17,0,0.0,-324.67,11,Tier 3 - Needs Coaching
+10237,Shanghai,6,151.67,0,0.0,-61.83,11,Tier 3 - Needs Coaching
+12402,Shanghai,6,166.33,0,0.0,-104.83,11,Tier 3 - Needs Coaching
+13378,Shanghai,6,78.5,0,0.0,-126.17,11,Tier 4 - High SLA Risk
+13469,Shanghai,6,155.17,0,0.0,-56.83,11,Tier 4 - High SLA Risk
+15601,Shanghai,6,207.33,0,0.0,-53.5,11,Tier 4 - High SLA Risk
+421,Shanghai,5,149.0,0,0.0,-53.6,12,Tier 1 - Elite (Top 25%)
+863,Shanghai,5,325.8,0,0.0,-397.6,12,Tier 1 - Elite (Top 25%)
+1447,Shanghai,5,99.8,0,0.0,-129.8,12,Tier 1 - Elite (Top 25%)
+1639,Shanghai,5,116.2,0,0.0,-78.2,12,Tier 1 - Elite (Top 25%)
+2380,Shanghai,5,68.6,0,0.0,-123.2,12,Tier 1 - Elite (Top 25%)
+2541,Shanghai,5,198.4,0,0.0,-82.2,12,Tier 1 - Elite (Top 25%)
+2944,Shanghai,5,154.0,0,0.0,-87.4,12,Tier 1 - Elite (Top 25%)
+5347,Shanghai,5,232.2,0,0.0,-98.0,12,Tier 2 - Reliable
+5554,Shanghai,5,67.2,0,0.0,-126.8,12,Tier 2 - Reliable
+5656,Shanghai,5,66.4,0,0.0,-106.0,12,Tier 2 - Reliable
+7141,Shanghai,5,144.8,0,0.0,-430.0,12,Tier 2 - Reliable
+7267,Shanghai,5,128.2,0,0.0,-120.0,12,Tier 2 - Reliable
+8025,Shanghai,5,256.6,0,0.0,-88.8,12,Tier 2 - Reliable
+8566,Shanghai,5,146.8,0,0.0,-97.8,12,Tier 2 - Reliable
+9011,Shanghai,5,194.4,0,0.0,-143.4,12,Tier 3 - Needs Coaching
+9557,Shanghai,5,65.6,0,0.0,-181.8,12,Tier 3 - Needs Coaching
+9580,Shanghai,5,74.6,0,0.0,-162.4,12,Tier 3 - Needs Coaching
+11359,Shanghai,5,113.8,0,0.0,-101.2,12,Tier 3 - Needs Coaching
+11940,Shanghai,5,131.4,0,0.0,-140.4,12,Tier 3 - Needs Coaching
+12816,Shanghai,5,144.4,0,0.0,-87.2,12,Tier 3 - Needs Coaching
+13321,Shanghai,5,138.8,0,0.0,-376.2,12,Tier 3 - Needs Coaching
+13324,Shanghai,5,74.4,0,0.0,-124.8,12,Tier 3 - Needs Coaching
+13403,Shanghai,5,61.8,0,0.0,-125.2,12,Tier 4 - High SLA Risk
+13492,Shanghai,5,271.8,0,0.0,-54.8,12,Tier 4 - High SLA Risk
+13523,Shanghai,5,93.4,0,0.0,-100.2,12,Tier 4 - High SLA Risk
+13793,Shanghai,16,134.81,1,6.25,-100.81,13,Tier 4 - High SLA Risk
+2382,Shanghai,14,158.86,1,7.14,-54.93,14,Tier 4 - High SLA Risk
+3564,Shanghai,14,116.86,1,7.14,-98.64,14,Tier 4 - High SLA Risk
+7706,Shanghai,11,209.09,1,9.09,-196.73,15,Tier 4 - High SLA Risk
+12100,Shanghai,11,164.55,1,9.09,-96.0,15,Tier 4 - High SLA Risk
+13796,Shanghai,10,245.0,1,10.0,-16.2,16,Tier 4 - High SLA Risk
+1616,Shanghai,9,223.22,1,11.11,-15.11,17,Tier 4 - High SLA Risk
+3180,Shanghai,9,225.44,1,11.11,-70.44,17,Tier 4 - High SLA Risk
+7938,Shanghai,9,273.11,1,11.11,-78.33,17,Tier 4 - High SLA Risk
+1964,Shanghai,8,168.25,1,12.5,-114.75,18,Tier 4 - High SLA Risk
+531,Shanghai,7,246.71,1,14.29,-66.29,19,Tier 4 - High SLA Risk
+10204,Shanghai,7,143.29,1,14.29,-45.57,19,Tier 4 - High SLA Risk
+14290,Shanghai,7,383.57,1,14.29,-82.86,19,Tier 4 - High SLA Risk
+5581,Shanghai,6,286.0,1,16.67,-21.67,20,Tier 4 - High SLA Risk
+15798,Shanghai,6,147.0,1,16.67,-66.17,20,Tier 4 - High SLA Risk
+6114,Shanghai,5,217.8,1,20.0,-68.2,21,Tier 4 - High SLA Risk
+10155,Shanghai,5,229.4,1,20.0,-41.8,21,Tier 4 - High SLA Risk
+11088,Shanghai,5,225.0,1,20.0,1.8,21,Tier 4 - High SLA Risk
+13575,Shanghai,5,118.8,1,20.0,-60.8,21,Tier 4 - High SLA Risk
+1022,Shanghai,5,213.4,2,40.0,39.0,22,Tier 4 - High SLA Risk
+15584,Shanghai,5,239.6,2,40.0,-9.8,22,Tier 4 - High SLA Risk
+221,Shanghai,6,262.67,3,50.0,-6.5,23,Tier 4 - High SLA Risk
+5549,Yantai,21,315.29,0,0.0,-115.05,1,Tier 2 - Reliable
+4857,Yantai,15,144.67,0,0.0,-110.33,2,Tier 2 - Reliable
+3944,Yantai,14,133.64,0,0.0,-119.86,3,Tier 1 - Elite (Top 25%)
+4923,Yantai,14,153.14,0,0.0,-238.93,3,Tier 2 - Reliable
+15102,Yantai,14,110.14,0,0.0,-224.64,3,Tier 4 - High SLA Risk
+15886,Yantai,14,66.64,0,0.0,-141.0,3,Tier 4 - High SLA Risk
+5019,Yantai,13,156.77,0,0.0,-87.23,4,Tier 2 - Reliable
+1225,Yantai,12,134.83,0,0.0,-95.25,5,Tier 1 - Elite (Top 25%)
+3389,Yantai,12,196.0,0,0.0,-101.83,5,Tier 1 - Elite (Top 25%)
+3939,Yantai,12,172.58,0,0.0,-89.42,5,Tier 1 - Elite (Top 25%)
+4997,Yantai,12,255.0,0,0.0,-283.42,5,Tier 2 - Reliable
+10794,Yantai,12,155.83,0,0.0,-84.67,5,Tier 3 - Needs Coaching
+11151,Yantai,12,155.33,0,0.0,-83.67,5,Tier 3 - Needs Coaching
+14232,Yantai,12,128.17,0,0.0,-75.75,5,Tier 4 - High SLA Risk
+548,Yantai,11,132.09,0,0.0,-77.27,6,Tier 1 - Elite (Top 25%)
+2916,Yantai,11,157.18,0,0.0,-109.36,6,Tier 1 - Elite (Top 25%)
+3230,Yantai,11,76.0,0,0.0,-121.18,6,Tier 1 - Elite (Top 25%)
+6142,Yantai,11,99.82,0,0.0,-74.45,6,Tier 2 - Reliable
+8370,Yantai,11,61.73,0,0.0,-119.27,6,Tier 3 - Needs Coaching
+10658,Yantai,11,127.73,0,0.0,-95.73,6,Tier 3 - Needs Coaching
+14215,Yantai,11,144.18,0,0.0,-140.64,6,Tier 4 - High SLA Risk
+14660,Yantai,11,103.55,0,0.0,-138.73,6,Tier 4 - High SLA Risk
+74,Yantai,10,147.0,0,0.0,-83.8,7,Tier 1 - Elite (Top 25%)
+205,Yantai,10,28.3,0,0.0,-187.3,7,Tier 1 - Elite (Top 25%)
+1038,Yantai,10,74.1,0,0.0,-149.4,7,Tier 1 - Elite (Top 25%)
+2358,Yantai,10,203.1,0,0.0,-79.0,7,Tier 1 - Elite (Top 25%)
+2594,Yantai,10,155.1,0,0.0,-78.4,7,Tier 1 - Elite (Top 25%)
+5099,Yantai,10,222.8,0,0.0,-95.9,7,Tier 2 - Reliable
+5207,Yantai,10,269.8,0,0.0,-105.9,7,Tier 2 - Reliable
+5481,Yantai,10,88.1,0,0.0,-295.7,7,Tier 2 - Reliable
+11613,Yantai,10,173.1,0,0.0,-83.6,7,Tier 3 - Needs Coaching
+13598,Yantai,10,173.6,0,0.0,-71.1,7,Tier 4 - High SLA Risk
+15724,Yantai,10,98.4,0,0.0,-88.0,7,Tier 4 - High SLA Risk
+325,Yantai,9,184.78,0,0.0,-98.67,8,Tier 1 - Elite (Top 25%)
+1682,Yantai,9,207.89,0,0.0,-86.67,8,Tier 1 - Elite (Top 25%)
+2624,Yantai,9,263.56,0,0.0,-115.0,8,Tier 1 - Elite (Top 25%)
+4873,Yantai,9,294.67,0,0.0,-114.11,8,Tier 2 - Reliable
+5367,Yantai,9,158.67,0,0.0,-84.11,8,Tier 2 - Reliable
+7283,Yantai,9,152.0,0,0.0,-98.0,8,Tier 2 - Reliable
+9655,Yantai,9,108.78,0,0.0,-123.44,8,Tier 3 - Needs Coaching
+10487,Yantai,9,96.67,0,0.0,-105.56,8,Tier 3 - Needs Coaching
+11436,Yantai,9,108.67,0,0.0,-128.78,8,Tier 3 - Needs Coaching
+12232,Yantai,9,120.0,0,0.0,-102.89,8,Tier 3 - Needs Coaching
+12563,Yantai,9,86.67,0,0.0,-105.67,8,Tier 4 - High SLA Risk
+14620,Yantai,9,277.44,0,0.0,-82.44,8,Tier 4 - High SLA Risk
+14738,Yantai,9,146.22,0,0.0,-101.33,8,Tier 4 - High SLA Risk
+14850,Yantai,9,142.89,0,0.0,-112.11,8,Tier 4 - High SLA Risk
+15594,Yantai,9,64.89,0,0.0,-129.89,8,Tier 4 - High SLA Risk
+2438,Yantai,8,83.75,0,0.0,-116.0,9,Tier 1 - Elite (Top 25%)
+2814,Yantai,8,163.38,0,0.0,-76.63,9,Tier 1 - Elite (Top 25%)
+3773,Yantai,8,233.5,0,0.0,-86.63,9,Tier 1 - Elite (Top 25%)
+4173,Yantai,8,165.25,0,0.0,-81.25,9,Tier 2 - Reliable
+6190,Yantai,8,134.0,0,0.0,-79.0,9,Tier 2 - Reliable
+6972,Yantai,8,147.5,0,0.0,-230.0,9,Tier 2 - Reliable
+9233,Yantai,8,122.88,0,0.0,-110.13,9,Tier 3 - Needs Coaching
+10224,Yantai,8,143.75,0,0.0,-99.38,9,Tier 3 - Needs Coaching
+11848,Yantai,8,78.75,0,0.0,-146.38,9,Tier 3 - Needs Coaching
+15114,Yantai,8,243.0,0,0.0,-95.63,9,Tier 4 - High SLA Risk
+15472,Yantai,8,57.13,0,0.0,-129.63,9,Tier 4 - High SLA Risk
+15654,Yantai,8,199.13,0,0.0,-87.13,9,Tier 4 - High SLA Risk
+15769,Yantai,8,137.63,0,0.0,-120.0,9,Tier 4 - High SLA Risk
+1215,Yantai,7,91.86,0,0.0,-83.86,10,Tier 1 - Elite (Top 25%)
+2679,Yantai,7,83.71,0,0.0,-86.71,10,Tier 1 - Elite (Top 25%)
+2700,Yantai,7,134.43,0,0.0,-312.0,10,Tier 1 - Elite (Top 25%)
+2714,Yantai,7,109.71,0,0.0,-72.0,10,Tier 1 - Elite (Top 25%)
+3809,Yantai,7,98.29,0,0.0,-116.57,10,Tier 1 - Elite (Top 25%)
+5342,Yantai,7,218.43,0,0.0,-122.0,10,Tier 2 - Reliable
+5778,Yantai,7,77.43,0,0.0,-106.86,10,Tier 2 - Reliable
+6546,Yantai,7,131.71,0,0.0,-79.57,10,Tier 2 - Reliable
+6717,Yantai,7,101.86,0,0.0,-80.0,10,Tier 2 - Reliable
+6766,Yantai,7,123.14,0,0.0,-135.71,10,Tier 2 - Reliable
+6883,Yantai,7,177.71,0,0.0,-324.43,10,Tier 2 - Reliable
+8160,Yantai,7,444.43,0,0.0,-114.86,10,Tier 3 - Needs Coaching
+8611,Yantai,7,167.43,0,0.0,-89.86,10,Tier 3 - Needs Coaching
+12217,Yantai,7,128.57,0,0.0,-85.71,10,Tier 3 - Needs Coaching
+12765,Yantai,7,162.0,0,0.0,-134.43,10,Tier 4 - High SLA Risk
+13998,Yantai,7,94.71,0,0.0,-133.14,10,Tier 4 - High SLA Risk
+14399,Yantai,7,152.0,0,0.0,-66.71,10,Tier 4 - High SLA Risk
+15193,Yantai,7,95.29,0,0.0,-126.43,10,Tier 4 - High SLA Risk
+15432,Yantai,7,156.57,0,0.0,-134.57,10,Tier 4 - High SLA Risk
+15502,Yantai,7,136.29,0,0.0,-82.57,10,Tier 4 - High SLA Risk
+1139,Yantai,6,292.67,0,0.0,-130.17,11,Tier 1 - Elite (Top 25%)
+1711,Yantai,6,268.33,0,0.0,-109.67,11,Tier 1 - Elite (Top 25%)
+1776,Yantai,6,147.0,0,0.0,-77.5,11,Tier 1 - Elite (Top 25%)
+2099,Yantai,6,102.0,0,0.0,-94.67,11,Tier 1 - Elite (Top 25%)
+3305,Yantai,6,167.33,0,0.0,-330.17,11,Tier 1 - Elite (Top 25%)
+3498,Yantai,6,241.33,0,0.0,-295.0,11,Tier 1 - Elite (Top 25%)
+4077,Yantai,6,444.5,0,0.0,-131.83,11,Tier 2 - Reliable
+5008,Yantai,6,205.5,0,0.0,-55.5,11,Tier 2 - Reliable
+5604,Yantai,6,216.5,0,0.0,-52.0,11,Tier 2 - Reliable
+5940,Yantai,6,241.67,0,0.0,-327.83,11,Tier 2 - Reliable
+6905,Yantai,6,81.83,0,0.0,-97.17,11,Tier 2 - Reliable
+6916,Yantai,6,252.0,0,0.0,-339.83,11,Tier 2 - Reliable
+7224,Yantai,6,145.67,0,0.0,-70.67,11,Tier 2 - Reliable
+8274,Yantai,6,101.67,0,0.0,-112.0,11,Tier 3 - Needs Coaching
+8485,Yantai,6,319.83,0,0.0,-85.0,11,Tier 3 - Needs Coaching
+9712,Yantai,6,193.17,0,0.0,-42.17,11,Tier 3 - Needs Coaching
+10517,Yantai,6,75.17,0,0.0,-101.0,11,Tier 3 - Needs Coaching
+11276,Yantai,6,122.17,0,0.0,-78.5,11,Tier 3 - Needs Coaching
+11708,Yantai,6,73.17,0,0.0,-129.17,11,Tier 3 - Needs Coaching
+12003,Yantai,6,147.33,0,0.0,-65.67,11,Tier 3 - Needs Coaching
+12132,Yantai,6,68.83,0,0.0,-105.67,11,Tier 3 - Needs Coaching
+12662,Yantai,6,79.83,0,0.0,-84.83,11,Tier 4 - High SLA Risk
+13856,Yantai,6,237.17,0,0.0,-92.0,11,Tier 4 - High SLA Risk
+13912,Yantai,6,124.0,0,0.0,-87.17,11,Tier 4 - High SLA Risk
+14421,Yantai,6,138.0,0,0.0,-411.33,11,Tier 4 - High SLA Risk
+1376,Yantai,5,68.2,0,0.0,-103.4,12,Tier 1 - Elite (Top 25%)
+1509,Yantai,5,91.6,0,0.0,-109.6,12,Tier 1 - Elite (Top 25%)
+2088,Yantai,5,201.2,0,0.0,-91.6,12,Tier 1 - Elite (Top 25%)
+2513,Yantai,5,272.4,0,0.0,-94.0,12,Tier 1 - Elite (Top 25%)
+2633,Yantai,5,135.4,0,0.0,-53.0,12,Tier 1 - Elite (Top 25%)
+3069,Yantai,5,89.2,0,0.0,-195.8,12,Tier 1 - Elite (Top 25%)
+3597,Yantai,5,144.8,0,0.0,-109.2,12,Tier 1 - Elite (Top 25%)
+3667,Yantai,5,126.4,0,0.0,-76.8,12,Tier 1 - Elite (Top 25%)
+4010,Yantai,5,216.6,0,0.0,-56.2,12,Tier 2 - Reliable
+5180,Yantai,5,70.0,0,0.0,-115.4,12,Tier 2 - Reliable
+5202,Yantai,5,146.0,0,0.0,-84.8,12,Tier 2 - Reliable
+5547,Yantai,5,244.6,0,0.0,-90.0,12,Tier 2 - Reliable
+5563,Yantai,5,85.0,0,0.0,-101.8,12,Tier 2 - Reliable
+5922,Yantai,5,24.4,0,0.0,-148.4,12,Tier 2 - Reliable
+6704,Yantai,5,122.4,0,0.0,-91.8,12,Tier 2 - Reliable
+6811,Yantai,5,97.2,0,0.0,-125.8,12,Tier 2 - Reliable
+7889,Yantai,5,103.4,0,0.0,-123.4,12,Tier 3 - Needs Coaching
+8198,Yantai,5,86.0,0,0.0,-108.0,12,Tier 3 - Needs Coaching
+8588,Yantai,5,89.0,0,0.0,-105.8,12,Tier 3 - Needs Coaching
+9059,Yantai,5,80.0,0,0.0,-79.0,12,Tier 3 - Needs Coaching
+9410,Yantai,5,224.6,0,0.0,-58.4,12,Tier 3 - Needs Coaching
+10122,Yantai,5,147.2,0,0.0,-32.2,12,Tier 3 - Needs Coaching
+10165,Yantai,5,126.4,0,0.0,-128.6,12,Tier 3 - Needs Coaching
+10647,Yantai,5,127.8,0,0.0,-111.4,12,Tier 3 - Needs Coaching
+10659,Yantai,5,224.0,0,0.0,-46.2,12,Tier 3 - Needs Coaching
+11162,Yantai,5,179.8,0,0.0,-140.4,12,Tier 3 - Needs Coaching
+11654,Yantai,5,364.0,0,0.0,-80.8,12,Tier 3 - Needs Coaching
+11748,Yantai,5,151.0,0,0.0,-142.0,12,Tier 3 - Needs Coaching
+11876,Yantai,5,142.6,0,0.0,-141.4,12,Tier 3 - Needs Coaching
+12414,Yantai,5,228.4,0,0.0,-76.4,12,Tier 4 - High SLA Risk
+12438,Yantai,5,85.6,0,0.0,-94.2,12,Tier 4 - High SLA Risk
+14038,Yantai,5,90.4,0,0.0,-103.2,12,Tier 4 - High SLA Risk
+14249,Yantai,5,118.4,0,0.0,-121.8,12,Tier 4 - High SLA Risk
+14917,Yantai,5,123.6,0,0.0,-114.8,12,Tier 4 - High SLA Risk
+15227,Yantai,5,125.6,0,0.0,-118.6,12,Tier 4 - High SLA Risk
+15570,Yantai,5,102.6,0,0.0,-51.6,12,Tier 4 - High SLA Risk
+15579,Yantai,5,124.8,0,0.0,-54.8,12,Tier 4 - High SLA Risk
+16029,Yantai,5,125.8,0,0.0,-381.0,12,Tier 4 - High SLA Risk
+6832,Yantai,5,200.8,1,20.0,-76.2,13,Tier 4 - High SLA Risk

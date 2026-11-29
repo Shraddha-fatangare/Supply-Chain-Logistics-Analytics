@@ -1,0 +1,44 @@
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+.Rapp.history
+
+# IDE / Editor configuration
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Large Big Data files (Preserved locally, excluded from GitHub 100MB limit)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/expanded_5gb/*
+!data/expanded_5gb/.gitkeep
+data/streaming/*
+!data/streaming/.gitkeep
+metastore_db/
+derby.log
+*.crc
+
+# Temporary MapReduce execution directories
+results/mapreduce/mr_benchmark_temp/
+results/mapreduce/job_output/
+results/mapreduce/job_output_sample/
+
+# Do NOT ignore sample fixtures and Power BI dimension datasets
+!data/staging/orders_sample.csv
+!data/staging/orders_sample.parquet
+!data/powerbi/*.csv

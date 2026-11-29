@@ -1,0 +1,119 @@
+{
+  "funnel_milestones": [
+    {
+      "stage_order": 1,
+      "stage_name": "1. Order Dispatched",
+      "volume": 10000,
+      "conversion_from_top_pct": 100.0,
+      "step_dropoff_pct": 0.0
+    },
+    {
+      "stage_order": 2,
+      "stage_name": "2. Courier Assigned",
+      "volume": 9975,
+      "conversion_from_top_pct": 99.75,
+      "step_dropoff_pct": 0.25
+    },
+    {
+      "stage_order": 3,
+      "stage_name": "3. Merchant Picked Up",
+      "volume": 10000,
+      "conversion_from_top_pct": 100.0,
+      "step_dropoff_pct": -0.25
+    },
+    {
+      "stage_order": 4,
+      "stage_name": "4. Hub Transfer Complete",
+      "volume": 10000,
+      "conversion_from_top_pct": 100.0,
+      "step_dropoff_pct": 0.0
+    },
+    {
+      "stage_order": 5,
+      "stage_name": "5. Customer Delivered",
+      "volume": 9965,
+      "conversion_from_top_pct": 99.65,
+      "step_dropoff_pct": 0.35
+    },
+    {
+      "stage_order": 6,
+      "stage_name": "6. On-Time SLA Met (Flawless Delivery)",
+      "volume": 9824,
+      "conversion_from_top_pct": 98.24,
+      "step_dropoff_pct": 1.41
+    }
+  ],
+  "latency_percentiles": [
+    {
+      "Operational Metric": "First-Mile Pickup Latency (min)",
+      "P50 (Median)": 113.0,
+      "P75": 183.0,
+      "P90": 346.1,
+      "P95": 489.0,
+      "P99 (Extreme Tail)": 1105.1
+    },
+    {
+      "Operational Metric": "Last-Mile Delivery Latency (min)",
+      "P50 (Median)": 105.0,
+      "P75": 189.0,
+      "P90": 314.0,
+      "P95": 449.0,
+      "P99 (Extreme Tail)": 679.0
+    },
+    {
+      "Operational Metric": "Total Hub Transit Time (hours)",
+      "P50 (Median)": 1365.0,
+      "P75": 2281.7,
+      "P90": 3032.4,
+      "P95": 3432.5,
+      "P99 (Extreme Tail)": 3985.6
+    }
+  ],
+  "city_predictability": [
+    {
+      "origin_city": "Chongqing",
+      "volume": 1869,
+      "p50_pickup": 111.0,
+      "p95_pickup": 464.5999999999999,
+      "late_rate_pct": 1.82,
+      "predictability_ratio_p95_p50": 4.19,
+      "customer_friction_risk": "High Risk (Unpredictable Delivery)"
+    },
+    {
+      "origin_city": "Hangzhou",
+      "volume": 3549,
+      "p50_pickup": 118.0,
+      "p95_pickup": 482.0,
+      "late_rate_pct": 1.8,
+      "predictability_ratio_p95_p50": 4.08,
+      "customer_friction_risk": "High Risk (Unpredictable Delivery)"
+    },
+    {
+      "origin_city": "Jilin",
+      "volume": 466,
+      "p50_pickup": 88.0,
+      "p95_pickup": 498.5,
+      "late_rate_pct": 0.0,
+      "predictability_ratio_p95_p50": 5.66,
+      "customer_friction_risk": "High Risk (Unpredictable Delivery)"
+    },
+    {
+      "origin_city": "Shanghai",
+      "volume": 2334,
+      "p50_pickup": 119.5,
+      "p95_pickup": 511.3499999999999,
+      "late_rate_pct": 3.17,
+      "predictability_ratio_p95_p50": 4.28,
+      "customer_friction_risk": "High Risk (Unpredictable Delivery)"
+    },
+    {
+      "origin_city": "Yantai",
+      "volume": 1782,
+      "p50_pickup": 105.0,
+      "p95_pickup": 486.7999999999993,
+      "late_rate_pct": 0.22,
+      "predictability_ratio_p95_p50": 4.64,
+      "customer_friction_risk": "High Risk (Unpredictable Delivery)"
+    }
+  ]
+}

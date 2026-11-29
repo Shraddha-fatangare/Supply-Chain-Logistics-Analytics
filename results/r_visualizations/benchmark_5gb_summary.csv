@@ -1,0 +1,11 @@
+city,record_origin,record_count
+Chongqing,replicated_source,22725037
+Chongqing,synthetic_variant,2523611
+Hangzhou,replicated_source,43113210
+Hangzhou,synthetic_variant,4791462
+Jilin,replicated_source,3166564
+Jilin,synthetic_variant,352028
+Shanghai,replicated_source,30129720
+Shanghai,synthetic_variant,3345114
+Yantai,replicated_source,13584864
+Yantai,synthetic_variant,1506899

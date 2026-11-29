@@ -1,0 +1,70 @@
+{
+  "benchmark_environment": "MacBook Air M4 (Local Single-Machine Runner)",
+  "input_directory": "/Users/shraddhafatangare/Documents/supply-chain-logistics/data/expanded_5gb",
+  "parquet_files_count": 118,
+  "input_size_gib": 5.009,
+  "input_size_bytes": 5378838259,
+  "total_rows_processed": 125238509,
+  "execution_time_seconds": 7.75,
+  "overall_throughput_rows_per_sec": 16161284.0,
+  "overall_throughput_mb_per_sec": 661.95,
+  "provenance_breakdown": {
+    "replicated_source_records": 112719395,
+    "replicated_source_pct": 90.0,
+    "synthetic_variant_records": 12519114,
+    "synthetic_variant_pct": 10.0
+  },
+  "city_origin_summary": [
+    {
+      "city": "Chongqing",
+      "record_origin": "replicated_source",
+      "record_count": 22725037
+    },
+    {
+      "city": "Chongqing",
+      "record_origin": "synthetic_variant",
+      "record_count": 2523611
+    },
+    {
+      "city": "Hangzhou",
+      "record_origin": "replicated_source",
+      "record_count": 43113210
+    },
+    {
+      "city": "Hangzhou",
+      "record_origin": "synthetic_variant",
+      "record_count": 4791462
+    },
+    {
+      "city": "Jilin",
+      "record_origin": "replicated_source",
+      "record_count": 3166564
+    },
+    {
+      "city": "Jilin",
+      "record_origin": "synthetic_variant",
+      "record_count": 352028
+    },
+    {
+      "city": "Shanghai",
+      "record_origin": "replicated_source",
+      "record_count": 30129720
+    },
+    {
+      "city": "Shanghai",
+      "record_origin": "synthetic_variant",
+      "record_count": 3345114
+    },
+    {
+      "city": "Yantai",
+      "record_origin": "replicated_source",
+      "record_count": 13584864
+    },
+    {
+      "city": "Yantai",
+      "record_origin": "synthetic_variant",
+      "record_count": 1506899
+    }
+  ],
+  "output_summary_csv": "/Users/shraddhafatangare/Documents/supply-chain-logistics/results/r_visualizations/benchmark_5gb_summary.csv"
+}
